@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.kototop_cmb.createtorpedotroubles.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "refmap": "createtorpedotroubles.refmap.json",
+  "mixins": [
+    "furnace_mixin",
+    "trail_mixin",
+    "creative_tab_render_mixin",
+    "creative_tab_build_contents_mixin",
+    "item_picker_menu_mixin",
+    "fluid_blob_burst_accessor",
+    "vanilla_fluid_targets_mixin",
+    "fuze_accessor"
+  ],
+  "client": [],
+  "server": []
+}

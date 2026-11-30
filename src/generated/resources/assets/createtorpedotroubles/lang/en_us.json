@@ -1,0 +1,14 @@
+{
+  "entity.createtorpedotroubles.small_aphe_bomb_projectile": "Small Aphe Bomb Projectile",
+  "entity.createtorpedotroubles.small_aphe_rocket_projectile": "Small Aphe Rocket Projectile",
+  "entity.createtorpedotroubles.small_he_bomb_projectile": "Small He Bomb Projectile",
+  "entity.createtorpedotroubles.small_he_rocket_projectile": "Small He Rocket Projectile",
+  "entity.createtorpedotroubles.small_he_torpedo_projectile": "Small He Torpedo Projectile",
+  "entity.createtorpedotroubles.small_liquid_bomb_projectile": "Small Liquid Bomb Projectile",
+  "entity.createtorpedotroubles.small_liquid_rocket_projectile": "Small Liquid Rocket Projectile",
+  "entity.createtorpedotroubles.small_shrapnel_bomb_projectile": "Small Shrapnel Bomb Projectile",
+  "entity.createtorpedotroubles.small_shrapnel_rocket_projectile": "Small Shrapnel Rocket Projectile",
+  "entity.createtorpedotroubles.small_smoke_bomb_projectile": "Small Smoke Bomb Projectile",
+  "entity.createtorpedotroubles.small_smoke_rocket_projectile": "Small Smoke Rocket Projectile",
+  "fluid.createtorpedotroubles.compressed_air": "Compressed Air"
+}

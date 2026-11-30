@@ -1,0 +1,8 @@
+{
+  "rocket_engine": {
+    "sounds": [
+      "createtorpedotroubles:rocket_engine"
+    ],
+    "subtitle": "createtorpedotroubles.subtitle.rocket_engine"
+  }
+}

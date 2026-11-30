@@ -1,0 +1,9 @@
+{
+  "type": "create:pressing",
+  "ingredients": [
+    {"item": "createtorpedotroubles:raw_rocket_fuel_nitro"}
+  ],
+  "results": [
+    {"id": "createtorpedotroubles:solid_rocket_fuel_nitro"}
+  ]
+}

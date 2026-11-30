@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "createtorpedotroubles:item/crafting_components/incomplete_small_torpedo_thruster"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " C ",
+    " R ",
+    " A "
+  ],
+  "key": {
+    "C": {
+      "item": "create:andesite_casing"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "A": {
+      "item": "create:andesite_alloy"
+    }
+  },
+  "result": {
+    "id": "createtorpedotroubles:small_munitions_holder",
+    "count": 4
+  }
+}

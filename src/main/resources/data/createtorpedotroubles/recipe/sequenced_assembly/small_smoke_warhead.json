@@ -1,0 +1,77 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "createtorpedotroubles:square_iron_sheet"
+  },
+  "results": [
+    {
+      "id": "createtorpedotroubles:small_smoke_warhead"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createtorpedotroubles:incomplete_small_smoke_warhead"
+        },
+        {
+          "item": "minecraft:wheat"
+        }
+      ],
+      "results": [
+        {
+          "id": "createtorpedotroubles:incomplete_small_smoke_warhead"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createtorpedotroubles:incomplete_small_smoke_warhead"
+        },
+        {
+          "item": "create:cinder_flour"
+        }
+      ],
+      "results": [
+        {
+          "id": "createtorpedotroubles:incomplete_small_smoke_warhead"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createtorpedotroubles:incomplete_small_smoke_warhead"
+        },
+        {
+          "item": "create:iron_sheet"
+        }
+      ],
+      "results": [
+        {
+          "id": "createtorpedotroubles:incomplete_small_smoke_warhead"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "createtorpedotroubles:incomplete_small_smoke_warhead"
+        }
+      ],
+      "results": [
+        {
+          "id": "createtorpedotroubles:small_smoke_warhead"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "createtorpedotroubles:incomplete_small_smoke_warhead"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {"item": "createtorpedotroubles:long_iron_sheet"},
+    {"item": "createtorpedotroubles:long_iron_sheet"},
+    {"item": "createtorpedotroubles:long_iron_sheet"},
+    {"item": "createtorpedotroubles:long_iron_sheet"}
+  ],
+  "result": {
+    "id": "createtorpedotroubles:long_iron_sheet_pack",
+    "count": 1
+  }
+}

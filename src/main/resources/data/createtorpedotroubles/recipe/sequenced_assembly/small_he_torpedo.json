@@ -1,0 +1,95 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "createtorpedotroubles:small_he_warhead"
+  },
+  "results": [
+    {
+      "id": "createtorpedotroubles:small_he_torpedo"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createtorpedotroubles:incomplete_small_he_torpedo"
+        },
+        {
+          "item": "createtorpedotroubles:small_air_tank"
+        }
+      ],
+      "results": [
+        {
+          "id": "createtorpedotroubles:incomplete_small_he_torpedo"
+        }
+      ]
+    },
+    {
+      "type": "create:filling",
+      "ingredients": [
+        {
+          "item": "createtorpedotroubles:incomplete_small_he_torpedo"
+        },
+        {
+          "type": "neoforge:tag",
+          "amount": 1000,
+          "tag": "c:compressed_air"
+        }
+      ],
+      "results": [
+        {
+          "id": "createtorpedotroubles:incomplete_small_he_torpedo"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createtorpedotroubles:incomplete_small_he_torpedo"
+        },
+        {
+          "item": "createtorpedotroubles:small_torpedo_thruster"
+        }
+      ],
+      "results": [
+        {
+          "id": "createtorpedotroubles:incomplete_small_he_torpedo"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createtorpedotroubles:incomplete_small_he_torpedo"
+        },
+        {
+          "item": "create:copper_nugget"
+        }
+      ],
+      "results": [
+        {
+          "id": "createtorpedotroubles:incomplete_small_he_torpedo"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "createtorpedotroubles:incomplete_small_he_torpedo"
+        }
+      ],
+      "results": [
+        {
+          "id": "createtorpedotroubles:small_he_torpedo"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "createtorpedotroubles:incomplete_small_he_torpedo"
+  }
+}

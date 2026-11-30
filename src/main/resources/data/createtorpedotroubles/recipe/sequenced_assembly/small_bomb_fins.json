@@ -1,0 +1,59 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "create:copper_nugget"
+  },
+  "loops": 2,
+  "results": [
+    {
+      "id": "createtorpedotroubles:small_bomb_fins"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createtorpedotroubles:incomplete_small_bomb_fins"
+        },
+        {
+          "item": "create:copper_sheet"
+        }
+      ],
+      "results": [
+        {
+          "id": "createtorpedotroubles:incomplete_small_bomb_fins"
+        }
+      ]
+    },
+    {
+      "type": "create:cutting",
+      "ingredients": [
+        {
+          "item": "createtorpedotroubles:incomplete_small_bomb_fins"
+        }
+      ],
+      "results": [
+        {
+          "id": "createtorpedotroubles:incomplete_small_bomb_fins"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "createtorpedotroubles:incomplete_small_bomb_fins"
+        }
+      ],
+      "results": [
+        {
+          "id": "createtorpedotroubles:incomplete_small_bomb_fins"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "createtorpedotroubles:incomplete_small_bomb_fins"
+  }
+}

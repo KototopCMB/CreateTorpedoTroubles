@@ -1,0 +1,15 @@
+{
+  "values": [
+    "createtorpedotroubles:small_he_rocket_projectile",
+    "createtorpedotroubles:small_shrapnel_rocket_projectile",
+    "createtorpedotroubles:small_smoke_rocket_projectile",
+    "createtorpedotroubles:small_liquid_rocket_projectile",
+    "createtorpedotroubles:small_aphe_rocket_projectile",
+    "createtorpedotroubles:small_he_bomb_projectile",
+    "createtorpedotroubles:small_shrapnel_bomb_projectile",
+    "createtorpedotroubles:small_smoke_bomb_projectile",
+    "createtorpedotroubles:small_liquid_bomb_projectile",
+    "createtorpedotroubles:small_aphe_bomb_projectile",
+    "createtorpedotroubles:small_he_torpedo_projectile"
+  ]
+}

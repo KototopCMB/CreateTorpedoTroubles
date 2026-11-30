@@ -1,0 +1,46 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "createtorpedotroubles:square_iron_sheet"
+  },
+  "loops": 1,
+  "results": [
+    {
+      "id": "createtorpedotroubles:small_liquid_warhead"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        { "item": "createtorpedotroubles:incomplete_small_liquid_warhead" },
+        { "item": "create:fluid_pipe" }
+      ],
+      "results": [
+        { "id": "createtorpedotroubles:incomplete_small_liquid_warhead" }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        { "item": "createtorpedotroubles:incomplete_small_liquid_warhead" },
+        { "item": "create:iron_sheet" }
+      ],
+      "results": [
+        { "id": "createtorpedotroubles:incomplete_small_liquid_warhead" }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        { "item": "createtorpedotroubles:incomplete_small_liquid_warhead" }
+      ],
+      "results": [
+        { "id": "createtorpedotroubles:incomplete_small_liquid_warhead" }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "createtorpedotroubles:incomplete_small_liquid_warhead"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "parent": "createtorpedotroubles:root",
+  "display": {
+    "icon": {
+      "id": "minecraft:baked_potato"
+    },
+    "title": {
+      "translate": "advancement.createtorpedotroubles.potato_rocket"
+    },
+    "description": {
+      "translate": "advancement.createtorpedotroubles.potato_rocket.desc"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "criteria": {
+    "impossible": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

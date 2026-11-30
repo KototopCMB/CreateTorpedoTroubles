@@ -1,0 +1,34 @@
+package com.kototop_cmb.createtorpedotroubles.munition.small.rocket;
+
+import com.kototop_cmb.createtorpedotroubles.createtorpedotroubles;
+import com.kototop_cmb.createtorpedotroubles.index.ctt_damage_types;
+import com.kototop_cmb.createtorpedotroubles.index.ctt_entity_types;
+import com.kototop_cmb.createtorpedotroubles.munition.ctt_damage_source;
+import rbasamoyai.createbigcannons.CreateBigCannons;
+import rbasamoyai.createbigcannons.config.CBCCfgMunitions;
+import rbasamoyai.createbigcannons.config.CBCConfigs;
+import rbasamoyai.createbigcannons.munitions.ShellExplosion;
+import rbasamoyai.createbigcannons.munitions.big_cannon.FuzedBigCannonProjectile;
+
+import net.minecraft.core.Position;
+import net.minecraft.core.registries.Registries;
+import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.level.Level;
+import net.minecraft.world.level.block.state.BlockState;
+
+import javax.annotation.Nonnull;
+
+public class small_aphe_rocket_projectile extends small_rocket_projectile {
+    public small_aphe_rocket_projectile(EntityType<? extends FuzedBigCannonProjectile> type, Level level) { super(type, level); }
+    @Override
+    protected void detonate(Position pos) {
+        float explosivePower = this.getRocketProperties().explosivePower();
+        ShellExplosion ex = new ShellExplosion(this.level(), this, new ctt_damage_source(
+                this.level().registryAccess().registryOrThrow(Registries.DAMAGE_TYPE)
+                        .getHolderOrThrow(ctt_damage_types.SMALL_ROCKET)
+        ), pos.x(), pos.y(), pos.z(), explosivePower, explosivePower*3/2, false, ((CBCCfgMunitions.GriefState)CBCConfigs.server().munitions.damageRestriction.get()).explosiveInteraction());
+        CreateBigCannons.handleCustomExplosion(this.level(), ex);
+    }
+    @Override public BlockState getRenderedBlockState() { return createtorpedotroubles.SMALL_APHE_ROCKET_BLOCK.get().defaultBlockState(); }
+    @Nonnull @Override protected small_rocket_properties getRocketProperties() { return ctt_entity_types.SMALL_APHE_ROCKET_PROJECTILE_HANDLER.getPropertiesOf(this); }
+}

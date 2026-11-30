@@ -1,0 +1,18 @@
+{
+  "entity_damage": 25.0,
+  "durability_mass": 1.5,
+  "renders_invulnerable": false,
+  "ignores_invulnerability": true,
+  "ignores_entity_armor": true,
+  "gravity": -0.05,
+  "drag": 0.01,
+  "quadratic_drag": false,
+  "knockback": 0.5,
+  "penetration": 0.5,
+  "toughness": 1,
+  "deflection": 0.0,
+  "explosive_power": 0.5,
+  "millibuckets_per_fluid_blob": 125,
+  "millibuckets_per_area_of_effect_radius": 125,
+  "fluid_blob_spread": 0.5
+}

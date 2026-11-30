@@ -1,0 +1,38 @@
+{
+  "variants": {
+    "face=floor,facing=north": {
+      "model": "createtorpedotroubles:block/small_munitions_holder"
+    },
+    "face=floor,facing=east": {
+      "model": "createtorpedotroubles:block/small_munitions_holder",
+      "y": 90
+    },
+    "face=floor,facing=south": {
+      "model": "createtorpedotroubles:block/small_munitions_holder",
+      "y": 180
+    },
+    "face=floor,facing=west": {
+      "model": "createtorpedotroubles:block/small_munitions_holder",
+      "y": 270
+    },
+    "face=ceiling,facing=north": {
+      "model": "createtorpedotroubles:block/small_munitions_holder",
+      "x": 180,
+      "y":180
+    },
+    "face=ceiling,facing=east": {
+      "model": "createtorpedotroubles:block/small_munitions_holder",
+      "x": 180,
+      "y": 270
+    },
+    "face=ceiling,facing=south": {
+      "model": "createtorpedotroubles:block/small_munitions_holder",
+      "x": 180
+    },
+    "face=ceiling,facing=west": {
+      "model": "createtorpedotroubles:block/small_munitions_holder",
+      "x": 180,
+      "y": 90
+    }
+  }
+}

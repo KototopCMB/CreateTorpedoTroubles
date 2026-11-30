@@ -1,0 +1,80 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "createtorpedotroubles:long_iron_sheet_pack"
+  },
+  "loops": 2,
+  "results": [
+    {
+      "id": "createtorpedotroubles:launch_tube"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createtorpedotroubles:incomplete_launch_tube"
+        },
+        {
+          "item": "createtorpedotroubles:long_iron_sheet_pack"
+        }
+      ],
+      "results": [
+        {
+          "id": "createtorpedotroubles:incomplete_launch_tube"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createtorpedotroubles:incomplete_launch_tube"
+        },
+        {
+          "item": "createtorpedotroubles:brass_wire"
+        }
+      ],
+      "results": [
+        {
+          "id": "createtorpedotroubles:incomplete_launch_tube"
+        }
+      ]
+    },
+    {
+      "type": "create:filling",
+      "ingredients": [
+        {
+          "item": "createtorpedotroubles:incomplete_launch_tube"
+        },
+        {
+          "type": "neoforge:single",
+          "amount": 100,
+          "fluid": "minecraft:lava"
+        }
+      ],
+      "results": [
+        {
+          "id": "createtorpedotroubles:launch_tube"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "createtorpedotroubles:incomplete_launch_tube"
+        }
+      ],
+      "results": [
+        {
+          "id": "createtorpedotroubles:incomplete_launch_tube"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "createtorpedotroubles:incomplete_launch_tube"
+  }
+}

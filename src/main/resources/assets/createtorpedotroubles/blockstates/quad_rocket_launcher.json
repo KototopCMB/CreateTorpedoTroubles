@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "createtorpedotroubles:block/quad_rocket_launcher_middle", "y": 0 },
+    "facing=east":  { "model": "createtorpedotroubles:block/quad_rocket_launcher_middle", "y": 90 },
+    "facing=south": { "model": "createtorpedotroubles:block/quad_rocket_launcher_middle", "y": 180 },
+    "facing=west":  { "model": "createtorpedotroubles:block/quad_rocket_launcher_middle", "y": 270 }
+  }
+}

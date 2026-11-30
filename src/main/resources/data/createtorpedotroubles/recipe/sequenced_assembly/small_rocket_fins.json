@@ -1,0 +1,43 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "createtorpedotroubles:long_iron_sheet"
+  },
+  "loops": 3,
+  "results": [
+    {
+      "id": "createtorpedotroubles:small_rocket_fins"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:cutting",
+      "ingredients": [
+        {
+          "item": "createtorpedotroubles:incomplete_small_rocket_fins"
+        }
+      ],
+      "results": [
+        {
+          "id": "createtorpedotroubles:incomplete_small_rocket_fins"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "createtorpedotroubles:incomplete_small_rocket_fins"
+        }
+      ],
+      "results": [
+        {
+          "id": "createtorpedotroubles:small_rocket_fins"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "createtorpedotroubles:incomplete_small_rocket_fins"
+  }
+}

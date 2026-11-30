@@ -1,0 +1,15 @@
+{
+  "type": "create:cutting",
+  "ingredients": [
+    {
+      "item": "create:andesite_alloy"
+    }
+  ],
+  "processingTime": 100,
+  "results": [
+    {
+      "id": "createtorpedotroubles:small_munitions_connector",
+      "count": 8
+    }
+  ]
+}

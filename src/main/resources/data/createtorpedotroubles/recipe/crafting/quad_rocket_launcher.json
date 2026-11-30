@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "LRL",
+    "III",
+    "LRL"
+  ],
+  "key": {
+    "L": {
+      "item": "createtorpedotroubles:launch_tube"
+    },
+    "I": {
+      "item": "create:industrial_iron_block"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "result": {
+    "id": "createtorpedotroubles:quad_rocket_launcher",
+    "count": 1
+  }
+}

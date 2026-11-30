@@ -1,0 +1,12 @@
+{
+  "variants": {
+    "facing=north,offset=front": { "model": "createtorpedotroubles:block/quad_rocket_launcher_front", "y": 0 },
+    "facing=east,offset=front":  { "model": "createtorpedotroubles:block/quad_rocket_launcher_front", "y": 90 },
+    "facing=south,offset=front": { "model": "createtorpedotroubles:block/quad_rocket_launcher_front", "y": 180 },
+    "facing=west,offset=front":  { "model": "createtorpedotroubles:block/quad_rocket_launcher_front", "y": 270 },
+    "facing=north,offset=back":  { "model": "createtorpedotroubles:block/quad_rocket_launcher_back", "y": 0 },
+    "facing=east,offset=back":   { "model": "createtorpedotroubles:block/quad_rocket_launcher_back", "y": 90 },
+    "facing=south,offset=back":  { "model": "createtorpedotroubles:block/quad_rocket_launcher_back", "y": 180 },
+    "facing=west,offset=back":   { "model": "createtorpedotroubles:block/quad_rocket_launcher_back", "y": 270 }
+  }
+}

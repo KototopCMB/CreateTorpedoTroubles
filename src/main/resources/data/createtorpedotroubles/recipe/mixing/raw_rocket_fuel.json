@@ -1,0 +1,16 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    {"item": "minecraft:gunpowder"},
+    {"item": "createtorpedotroubles:coal_dust"},
+    {"item": "create:cinder_flour"},
+    {
+      "type": "neoforge:single",
+      "amount": 100,
+      "fluid": "minecraft:water"
+    }
+  ],
+  "results": [
+    {"id": "createtorpedotroubles:raw_rocket_fuel"}
+  ]
+}

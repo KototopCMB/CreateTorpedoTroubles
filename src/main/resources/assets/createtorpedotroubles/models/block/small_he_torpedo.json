@@ -1,0 +1,6 @@
+{
+  "parent": "createtorpedotroubles:item/munitions/small_torpedo",
+  "textures": {
+    "7": "createtorpedotroubles:item/munitions/small_he_torpedo"
+  }
+}

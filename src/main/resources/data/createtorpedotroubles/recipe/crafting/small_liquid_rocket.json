@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "createtorpedotroubles:small_liquid_warhead" },
+    { "item": "createtorpedotroubles:small_solid_fuel_tank" },
+    { "item": "createtorpedotroubles:small_rocket_fins" }
+  ],
+  "result": {
+    "id": "createtorpedotroubles:small_liquid_rocket",
+    "count": 1
+  }
+}
