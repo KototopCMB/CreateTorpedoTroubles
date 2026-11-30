@@ -1,0 +1,7 @@
+{
+  "parent": "createtorpedotroubles:item/munitions/small_rocket",
+  "textures": {
+    "1": "createtorpedotroubles:item/munitions/small_rocket",
+"2": "createtorpedotroubles:item/munitions/small_aphe_warhead"
+  }
+}

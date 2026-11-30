@@ -1,0 +1,6 @@
+{
+	"parent": "createtorpedotroubles:item/components/small_warhead",
+	"textures": {
+		"1": "createtorpedotroubles:item/munitions/small_he_warhead"
+	}
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "minecraft:bread" },
+    { "item": "minecraft:wheat" },
+    { "item": "minecraft:cooked_chicken" },
+    { "item": "minecraft:egg"}
+  ],
+  "result": {
+    "id": "createtorpedotroubles:gun_moist_nugget",
+    "count": 12
+  }
+}

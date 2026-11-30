@@ -1,0 +1,7 @@
+{
+  "parent": "createtorpedotroubles:item/munitions/small_bomb",
+  "textures": {
+    "1": "createtorpedotroubles:item/munitions/small_liquid_warhead",
+    "2": "createtorpedotroubles:item/munitions/small_bomb_fins"
+  }
+}

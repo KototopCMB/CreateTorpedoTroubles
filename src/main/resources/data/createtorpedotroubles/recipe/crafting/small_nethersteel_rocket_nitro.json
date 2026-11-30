@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "createbigcannons:nethersteel_ingot" },
+    { "item": "createtorpedotroubles:small_solid_fuel_tank_nitro" },
+    { "item": "createtorpedotroubles:small_rocket_fins" }
+  ],
+  "result": {
+    "id": "createtorpedotroubles:small_nethersteel_rocket",
+    "count": 1,
+    "components": {
+      "createtorpedotroubles:nitro_fuel": true
+    }
+  }
+}

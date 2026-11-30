@@ -1,0 +1,15 @@
+{
+  "type": "create:cutting",
+  "ingredients": [
+    {
+      "item": "create:iron_sheet"
+    }
+  ],
+  "processingTime": 50,
+  "results": [
+    {
+      "id": "createtorpedotroubles:long_iron_sheet",
+      "count": 2
+    }
+  ]
+}

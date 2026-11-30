@@ -1,0 +1,309 @@
+{
+  "itemGroup.createtorpedotroubles": "Create: Torpedo Troubles",
+  "itemGroup.createtorpedotroubles.munitions": "Create: Torpedo Troubles",
+
+  "createtorpedotroubles.shell.tooltip.fuze": "Fuze:",
+  "createtorpedotroubles.shell.tooltip.shift_for_info": "Hold [Shift] for description",
+
+
+
+
+
+  "item.createtorpedotroubles.small_he_rocket": "High Explosive Strike Rocket",
+  "item.createtorpedotroubles.small_he_rocket.tooltip": "HIGH EXPLOSIVE STRIKE ROCKET",
+  "createtorpedotroubles.small_he_rocket.tooltip.summary": "Compact _high-explosive rocket_ for engaging _light ground targets and infantry._ Attach a _fuze_ for detonation.",
+  "createtorpedotroubles.small_he_rocket.tooltip.condition1": "On Detonation",
+  "createtorpedotroubles.small_he_rocket.tooltip.behaviour1": "Explodes, dealing _high damage_ in a _small radius._",
+
+  "item.createtorpedotroubles.small_shrapnel_rocket": "Shrapnel Strike Rocket",
+  "item.createtorpedotroubles.small_shrapnel_rocket.tooltip": "SHRAPNEL STRIKE ROCKET",
+  "createtorpedotroubles.small_shrapnel_rocket.tooltip.summary": "Compact _shrapnel rocket_ for engaging _infantry and air targets._ Attach a _fuze_ for detonation.",
+  "createtorpedotroubles.small_shrapnel_rocket.tooltip.condition1": "On Detonation",
+  "createtorpedotroubles.small_shrapnel_rocket.tooltip.behaviour1": "Releases a _narrow cone of shrapnel_ in its direction.",
+
+  "item.createtorpedotroubles.small_smoke_rocket": "Smoke Strike Rocket",
+  "item.createtorpedotroubles.small_smoke_rocket.tooltip": "SMOKE STRIKE ROCKET",
+  "createtorpedotroubles.small_smoke_rocket.tooltip.summary": "Compact _smoke rocket_ for creating _smoke screens_ or sending _signals._ Attach a _fuze_ for detonation.",
+  "createtorpedotroubles.small_smoke_rocket.tooltip.condition1": "On Detonation",
+  "createtorpedotroubles.small_smoke_rocket.tooltip.behaviour1": "Creates a _smoke cloud_ that _blocks vision._",
+
+  "item.createtorpedotroubles.small_liquid_rocket": "Liquid Strike Rocket",
+  "item.createtorpedotroubles.small_liquid_rocket.tooltip": "LIQUID STRIKE ROCKET",
+  "createtorpedotroubles.small_liquid_rocket.tooltip.summary": "Compact _liquid rocket_ for _chemical_ warfare. Attach a _fuze_ for detonation.",
+  "createtorpedotroubles.small_liquid_rocket.tooltip.condition1": "On Detonation",
+  "createtorpedotroubles.small_liquid_rocket.tooltip.behaviour1": "Releases _fluid_ in the area.",
+
+  "item.createtorpedotroubles.small_aphe_rocket": "APHE Strike Rocket",
+  "item.createtorpedotroubles.small_aphe_rocket.tooltip": "APHE STRIKE ROCKET",
+  "createtorpedotroubles.small_aphe_rocket.tooltip.summary": "Compact _armor-piercing high-explosive rocket_ against _medium armoured_ targets. Attach a _fuze_ for detonation.",
+  "createtorpedotroubles.small_aphe_rocket.tooltip.condition1": "On Detonation",
+  "createtorpedotroubles.small_aphe_rocket.tooltip.behaviour1": "Explodes.",
+
+  "item.createtorpedotroubles.small_nethersteel_rocket": "Nethersteel Strike Rocket",
+  "item.createtorpedotroubles.small_nethersteel_rocket.tooltip": "NETHERSTEEL STRIKE ROCKET",
+  "createtorpedotroubles.small_nethersteel_rocket.tooltip.summary": "Compact _armor-piercing rocket_ against _heavy armoured_ targets. Very fast, very high penetration.",
+
+
+
+
+
+  "item.createtorpedotroubles.small_he_torpedo": "Small HE Torpedo",
+  "item.createtorpedotroubles.small_he_torpedo.tooltip": "SMALL HE TORPEDO",
+  "createtorpedotroubles.small_he_torpedo.tooltip.summary": "Compact _high-explosive torpedo._ Engine runs _only underwater._ Maintains _set depth_ while active.",
+  "createtorpedotroubles.small_he_torpedo.tooltip.condition1": "On Detonation",
+  "createtorpedotroubles.small_he_torpedo.tooltip.behaviour1": "Explodes, dealing _high damage_ in a _small radius._",
+
+
+
+
+
+  "item.createtorpedotroubles.small_he_bomb": "Small High Explosive Bomb",
+  "item.createtorpedotroubles.small_he_bomb.tooltip": "SMALL HIGH EXPLOSIVE BOMB",
+  "createtorpedotroubles.small_he_bomb.tooltip.summary": "A _free-fall high-explosive bomb._ No propulsion — drop from above. Attach a _fuze_ for detonation.",
+  "createtorpedotroubles.small_he_bomb.tooltip.condition1": "On Detonation",
+  "createtorpedotroubles.small_he_bomb.tooltip.behaviour1": "Explodes, dealing _high damage_ in a _small radius._",
+
+  "item.createtorpedotroubles.small_shrapnel_bomb": "Small Shrapnel Bomb",
+  "item.createtorpedotroubles.small_shrapnel_bomb.tooltip": "SMALL SHRAPNEL BOMB",
+  "createtorpedotroubles.small_shrapnel_bomb.tooltip.summary": "A _free-fall shrapnel bomb._ No propulsion — drop from above. Attach a _fuze_ for detonation.",
+  "createtorpedotroubles.small_shrapnel_bomb.tooltip.condition1": "On Detonation",
+  "createtorpedotroubles.small_shrapnel_bomb.tooltip.behaviour1": "Releases a _narrow cone of shrapnel_ in its direction.",
+
+  "item.createtorpedotroubles.small_smoke_bomb": "Small Smoke Bomb",
+  "item.createtorpedotroubles.small_smoke_bomb.tooltip": "SMALL SMOKE BOMB",
+  "createtorpedotroubles.small_smoke_bomb.tooltip.summary": "A _free-fall smoke bomb._ No propulsion — drop from above. Attach a _fuze_ for detonation.",
+  "createtorpedotroubles.small_smoke_bomb.tooltip.condition1": "On Detonation",
+  "createtorpedotroubles.small_smoke_bomb.tooltip.behaviour1": "Creates a _smoke cloud_ that _blocks vision._",
+
+  "item.createtorpedotroubles.small_liquid_bomb": "Small Liquid Bomb",
+  "item.createtorpedotroubles.small_liquid_bomb.tooltip": "SMALL LIQUID BOMB",
+  "createtorpedotroubles.small_liquid_bomb.tooltip.summary": "A _free-fall liquid bomb._ No propulsion — drop from above. Attach a _fuze_ for detonation.",
+  "createtorpedotroubles.small_liquid_bomb.tooltip.condition1": "On Detonation",
+  "createtorpedotroubles.small_liquid_bomb.tooltip.behaviour1": "Releases _fluid_ in the area.",
+
+  "item.createtorpedotroubles.small_aphe_bomb": "Small APHE Bomb",
+  "item.createtorpedotroubles.small_aphe_bomb.tooltip": "SMALL APHE BOMB",
+  "createtorpedotroubles.small_aphe_bomb.tooltip.summary": "An _armor-piercing high-explosive bomb._ No propulsion — drop from above. Attach a _fuze_ for detonation.",
+  "createtorpedotroubles.small_aphe_bomb.tooltip.condition1": "On Detonation",
+  "createtorpedotroubles.small_aphe_bomb.tooltip.behaviour1": "Explodes.",
+
+
+
+
+
+  "item.createtorpedotroubles.small_he_warhead": "Small High Explosive Warhead",
+  "createtorpedotroubles.small_he_warhead.tooltip": "SMALL HIGH EXPLOSIVE WARHEAD",
+  "createtorpedotroubles.small_he_warhead.tooltip.summary": "A compact explosive charge. Used for _small munitions._",
+
+  "item.createtorpedotroubles.small_shrapnel_warhead": "Small Shrapnel Warhead",
+  "createtorpedotroubles.small_shrapnel_warhead.tooltip": "SMALL SHRAPNEL WARHEAD",
+  "createtorpedotroubles.small_shrapnel_warhead.tooltip.summary": "A compact shrapnel charge. Used for _small munitions._",
+
+  "item.createtorpedotroubles.small_smoke_warhead": "Small Smoke Warhead",
+  "createtorpedotroubles.small_smoke_warhead.tooltip": "SMALL SMOKE WARHEAD",
+  "createtorpedotroubles.small_smoke_warhead.tooltip.summary": "A compact smoke charge. Used for _small munitions._",
+
+  "item.createtorpedotroubles.small_liquid_warhead": "Small Liquid Warhead",
+  "item.createtorpedotroubles.small_liquid_warhead.tooltip": "SMALL LIQUID WARHEAD",
+  "createtorpedotroubles.small_liquid_warhead.tooltip.summary": "A compact liquid charge. Used for _small liquid munitions._",
+
+  "item.createtorpedotroubles.small_aphe_warhead": "Small APHE Warhead",
+  "item.createtorpedotroubles.small_aphe_warhead.tooltip": "SMALL APHE WARHEAD",
+  "createtorpedotroubles.small_aphe_warhead.tooltip.summary": "An _armor-piercing high-explosive_ charge. Used for _small APHE munitions._",
+
+  "item.createtorpedotroubles.incomplete_small_he_warhead": "Incomplete Small High Explosive Warhead",
+  "item.createtorpedotroubles.incomplete_small_shrapnel_warhead": "Incomplete Small Shrapnel Warhead",
+  "item.createtorpedotroubles.incomplete_small_smoke_warhead": "Incomplete Small Smoke Warhead",
+  "item.createtorpedotroubles.incomplete_small_liquid_warhead": "Incomplete Small Liquid Warhead",
+  "item.createtorpedotroubles.incomplete_small_aphe_warhead": "Incomplete Small APHE Warhead",
+
+  "item.createtorpedotroubles.incomplete_small_he_torpedo": "Incomplete Small HE Torpedo",
+
+
+
+
+
+  "block.createtorpedotroubles.small_munitions_holder": "Small Universal Holder",
+  "block.createtorpedotroubles.small_munitions_holder.tooltip": "SMALL UNIVERSAL HOLDER",
+  "block.createtorpedotroubles.small_munitions_holder.tooltip.summary": "Allows to _attach and launch_ strike missiles and small bombs. Requires small pylons.",
+
+  "block.createtorpedotroubles.quad_rocket_launcher": "Quad Rocket Launcher",
+  "block.createtorpedotroubles.quad_rocket_launcher.tooltip": "QUAD ROCKET LAUNCHER",
+  "block.createtorpedotroubles.quad_rocket_launcher.tooltip.summary": "Launches _strike rockets_ with a good _initial velocity._ Great for _ground-based_ launchers. Glue all blocks before assembling to contraption.",
+  "block.createtorpedotroubles.quad_rocket_launcher.not_enough_space": "Not enough space for placement",
+
+  "item.createtorpedotroubles.small_munitions_connector": "Small Pylon",
+  "createtorpedotroubles.small_munitions_connector.tooltip": "SMALL PYLON",
+  "createtorpedotroubles.small_munitions_connector.tooltip.summary": "Component that _connects_ ammunition to holder.",
+
+  "item.createtorpedotroubles.debug_bazooka": "Debug Bazooka",
+  "createtorpedotroubles.debug_bazooka.tooltip": "DEBUG BAZOOKA",
+  "createtorpedotroubles.debug_bazooka.tooltip.summary": "Launches any projectile from inventory.",
+
+
+
+
+
+  "block.createtorpedotroubles.air_intake": "Air Intake",
+  "block.createtorpedotroubles.air_intake.tooltip": "AIR INTAKE",
+  "block.createtorpedotroubles.air_intake.tooltip.summary": "Takes _air_ from the atmosphere, which is then _compressed_ by a pump.",
+
+
+
+
+
+  "item.createtorpedotroubles.small_solid_fuel_tank": "Small Solid Fuel Tank",
+  "item.createtorpedotroubles.incomplete_small_solid_fuel_tank": "Incomplete Small Solid Fuel Tank",
+
+  "item.createtorpedotroubles.small_solid_fuel_tank_nitro": "Small Solid Fuel Tank",
+  "item.createtorpedotroubles.incomplete_small_solid_fuel_tank_nitro": "Incomplete Small Solid Fuel Tank",
+
+  "item.createtorpedotroubles.small_air_tank": "Small Air Tank",
+  "item.createtorpedotroubles.incomplete_small_air_tank": "Incomplete Small Air Tank",
+
+  "item.createtorpedotroubles.small_rocket_fins": "Small Rocket Fins",
+  "item.createtorpedotroubles.incomplete_small_rocket_fins": "Incomplete Small Rocket Fins",
+
+  "item.createtorpedotroubles.small_bomb_fins": "Small Bomb Fins",
+  "item.createtorpedotroubles.incomplete_small_bomb_fins": "Incomplete Small Bomb Fins",
+
+  "item.createtorpedotroubles.small_torpedo_thruster": "Small Torpedo Propulsion System",
+  "item.createtorpedotroubles.incomplete_small_torpedo_thruster": "Incomplete Small Torpedo Propulsion System",
+
+  "item.createtorpedotroubles.nitro_rocket_fuel": "Creative Nitro Rocket Fuel",
+  "item.createtorpedotroubles.nitro_rocket_fuel.tooltip": "CREATIVE NITRO ROCKET FUEL",
+  "createtorpedotroubles.nitro_rocket_fuel.tooltip.summary": "High-power rocket fuel. Significantly increases _thrust._",
+  "createtorpedotroubles.nitro_rocket_fuel.tooltip.condition1": "Effects",
+  "createtorpedotroubles.nitro_rocket_fuel.tooltip.behaviour1": "Thrust +100%%",
+
+  "item.createtorpedotroubles.solid_rocket_fuel": "Solid Rocket Fuel",
+  "item.createtorpedotroubles.solid_rocket_fuel.tooltip": "SOLID ROCKET FUEL",
+  "createtorpedotroubles.solid_rocket_fuel.tooltip.summary": "_Compacted rocket propellant._ Used to craft _rocket components._",
+
+  "item.createtorpedotroubles.solid_rocket_fuel_nitro": "Solid Rocket Fuel",
+  "item.createtorpedotroubles.solid_rocket_fuel_nitro.tooltip": "SOLID ROCKET FUEL",
+  "createtorpedotroubles.solid_rocket_fuel_nitro.tooltip.summary": "_Compacted rocket propellant._ Used to craft _rocket components._",
+
+  "item.createtorpedotroubles.raw_rocket_fuel": "Raw Rocket Fuel",
+  "item.createtorpedotroubles.raw_rocket_fuel.tooltip": "RAW ROCKET FUEL",
+  "createtorpedotroubles.raw_rocket_fuel.tooltip.summary": "A _mixture of propellant ingredients._ Too soft to be called _solid._",
+  "createtorpedotroubles.raw_rocket_fuel.tooltip.condition1": "Processing",
+  "createtorpedotroubles.raw_rocket_fuel.tooltip.behaviour1": "Use a _Mechanical Press_ to compact into _Solid Rocket Fuel._",
+
+  "item.createtorpedotroubles.raw_rocket_fuel_nitro": "Raw Rocket Fuel",
+  "item.createtorpedotroubles.raw_rocket_fuel_nitro.tooltip": "RAW ROCKET FUEL",
+  "createtorpedotroubles.raw_rocket_fuel_nitro.tooltip.summary": "A _mixture of propellant ingredients._ Too soft to be called _solid._",
+  "createtorpedotroubles.raw_rocket_fuel_nitro.tooltip.condition1": "Processing",
+  "createtorpedotroubles.raw_rocket_fuel_nitro.tooltip.behaviour1": "Use a _Mechanical Press_ to compact into _Solid Rocket Fuel._",
+
+  "item.createtorpedotroubles.coal_dust": "Coal Dust",
+
+  "item.createtorpedotroubles.square_iron_sheet": "Square Iron Sheet",
+  "item.createtorpedotroubles.long_iron_sheet": "Long Iron Sheet",
+  "item.createtorpedotroubles.long_iron_sheet_pack": "Long Iron Sheet Pack",
+  "item.createtorpedotroubles.launch_tube": "Launch Tube",
+  "item.createtorpedotroubles.incomplete_launch_tube": "Incomplete Launch Tube",
+
+  "item.createtorpedotroubles.brass_wire": "Brass Wire",
+  "createtorpedotroubles.brass_wire.tooltip": "BRASS WIRE",
+  "createtorpedotroubles.brass_wire.tooltip.summary": "Used for soldering iron parts and in guidance systems.",
+
+  "gui.goggles.fluid_container": "Fluid Container:",
+  "gui.goggles.fluid_container.capacity": "Capacity: %s mB",
+  "fluid.createtorpedotroubles.compressed_air": "Compressed Air",
+
+
+
+
+
+  "item.createtorpedotroubles.gun_moist_nugget": "Mosin-Nagant 5453",
+
+
+
+
+
+  "advancement.createtorpedotroubles.root": "Torpedo Troubles",
+  "advancement.createtorpedotroubles.root.desc": "Prepare for the coming war",
+
+  "advancement.createtorpedotroubles.craft_rocket": "Rocket Science",
+  "advancement.createtorpedotroubles.craft_rocket.desc": "No, it wont fly to moon",
+
+  "advancement.createtorpedotroubles.craft_bomb": "Bombs Away",
+  "advancement.createtorpedotroubles.craft_bomb.desc": "Small but destructive",
+
+  "advancement.createtorpedotroubles.rocket_collector": "Hornets swarm",
+  "advancement.createtorpedotroubles.rocket_collector.desc": "Now launch them all to someone",
+
+  "advancement.createtorpedotroubles.furnace_explosion": "Whoops",
+  "advancement.createtorpedotroubles.furnace_explosion.desc": "Looks like this fuel only for rockets",
+
+  "advancement.createtorpedotroubles.potato_rocket": "Jet Cooked",
+  "advancement.createtorpedotroubles.potato_rocket.desc": "Cook a potato using a rocket's exhaust",
+
+  "advancement.createtorpedotroubles.gun_moist_nugget": "1.0.27_X5180",
+  "advancement.createtorpedotroubles.gun_moist_nugget.desc": "Whoever knows knows...",
+
+
+
+
+
+  "death.attack.small_rocket": "%1$s was destroyed by a missile strike",
+  "death.attack.small_rocket.player": "%1$s was hit by a missile from %2$s",
+  "death.attack.small_bomb": "%1$s caught the bomb",
+  "death.attack.small_bomb.player": "%1$s caught the bomb from %2$s",
+  "death.attack.small_torpedo": "%1$s confused himself with a ship and caught a torpedo",
+  "death.attack.small_torpedo.player": "%1$s was blown up by a torpedo launched by  %2$s",
+
+
+
+
+
+  "createtorpedotroubles.subtitle.rocket_engine": "Rocket engine firing",
+
+  "createtorpedotroubles.configuration.title": "Create: Torpedo Troubles Configs",
+  "createtorpedotroubles.configuration.section.createtorpedotroubles.common.toml": "Create: Torpedo Troubles Configs",
+  "createtorpedotroubles.configuration.section.createtorpedotroubles.common.toml.title": "Create: Torpedo Troubles Configs",
+
+  "createtorpedotroubles.config.sounds": "Sound Settings",
+
+  "createtorpedotroubles.config.rocketEngineVolume": "Volume multiplier for rocket engine sound",
+  "createtorpedotroubles.config.rocketEngineMaxDistance": "Approx distance for rocket engine sound",
+  "createtorpedotroubles.config.rocketEngineMaxPitch": "Max pitch for rocket engine sound",
+  "createtorpedotroubles.config.rocketEngineMinPitch": "Min pitch for rocket engine sound",
+
+
+
+  "createtorpedotroubles.config.launchers": "Launchers",
+
+  "createtorpedotroubles.config.bazooka": "Debug Bazooka",
+
+  "createtorpedotroubles.config.bazookaSpread": "Spread angle, degrees",
+  "createtorpedotroubles.config.bazookaRocketSpeed": "Initial velocity for rockets fired, m/s",
+  "createtorpedotroubles.config.bazookaTorpedoSpeed": "Initial velocity for torpedoes fired, m/s",
+  "createtorpedotroubles.config.bazookaBombSpeed": "Initial velocity for bombs fired, m/s",
+  "createtorpedotroubles.config.bazookaKnockback": "Knockback force applied to the player when firing",
+  "createtorpedotroubles.config.bazookaCooldown": "Cooldown after firing rockets&torpedoes, ticks",
+  "createtorpedotroubles.config.bazookaBombCooldown": "Cooldown after firing bombs, ticks",
+
+  "createtorpedotroubles.config.quadRocketLauncher": "Quad Rocket Launcher",
+
+  "createtorpedotroubles.config.quadRocketLauncherSpread": "Spread angle, degrees",
+  "createtorpedotroubles.config.quadRocketLauncherContraptionSpread": "If false, spread applies only to initial velocity",
+  "createtorpedotroubles.config.quadRocketLauncherVelocity": "Initial velocity for rockets fired, m/s",
+  "createtorpedotroubles.config.quadRocketLauncherCooldown": "Cooldown between firing, ticks",
+
+  "createtorpedotroubles.config.smallHolderLauncher": "Small Munitions Holder",
+
+  "createtorpedotroubles.config.smallHolderSpread": "Spread angle, degrees",
+  "createtorpedotroubles.config.smallHolderContraptionSpread": "If false, spread applies only to initial velocity",
+  "createtorpedotroubles.config.smallHolderVelocity": "Initial velocity for rockets&torpedoes fired, m/s",
+
+  "createtorpedotroubles.config.munitions": "Munitions",
+
+  "createtorpedotroubles.config.smallRockets": "Strike Rockets",
+
+  "createtorpedotroubles.config.smallRocketsAcceleration": "Acceleration, m/tick^2",
+  "createtorpedotroubles.config.smallRocketsBurnTime": "Burn time, ticks",
+  "createtorpedotroubles.config.smallRocketsNitroBoost": "Nitro fuel acceleration multiplier",
+  "createtorpedotroubles.config.exhaustDamage": "Exhaust damage"
+}

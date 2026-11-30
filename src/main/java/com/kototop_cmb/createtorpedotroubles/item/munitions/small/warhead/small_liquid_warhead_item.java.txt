@@ -1,0 +1,47 @@
+package com.kototop_cmb.createtorpedotroubles.item.munitions.small.warhead;
+
+import rbasamoyai.createbigcannons.index.CBCDataComponents;
+
+import net.minecraft.ChatFormatting;
+import net.minecraft.nbt.CompoundTag;
+import net.minecraft.network.chat.Component;
+import net.minecraft.world.item.Item;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.TooltipFlag;
+import net.minecraft.world.item.component.CustomData;
+
+import net.neoforged.neoforge.fluids.FluidStack;
+import net.neoforged.neoforge.fluids.capability.templates.FluidTank;
+
+import java.util.List;
+
+public class small_liquid_warhead_item extends Item {
+
+    public small_liquid_warhead_item(Properties properties) {
+        super(properties);
+    }
+
+    @Override
+    public void appendHoverText(ItemStack stack, TooltipContext ctx, List<Component> tooltip, TooltipFlag flag) {
+        super.appendHoverText(stack, ctx, tooltip, flag);
+
+        CustomData fluidData = stack.getOrDefault(CBCDataComponents.FLUID_CONTENT, CustomData.EMPTY);
+        int capacity = 1000;
+        if (!fluidData.isEmpty()) {
+            CompoundTag tag = fluidData.copyTag();
+            FluidTank tank = new FluidTank(capacity);
+            tank.readFromNBT(net.minecraft.core.RegistryAccess.EMPTY, tag);
+            FluidStack fs = tank.getFluid();
+            if (!fs.isEmpty()) {
+                tooltip.add(Component.translatable("gui.goggles.fluid_container").withStyle(ChatFormatting.GRAY));
+                tooltip.add(Component.literal(" ").append(fs.getHoverName()).withStyle(ChatFormatting.GRAY));
+                tooltip.add(Component.literal(" ").append(
+                                Component.literal(fs.getAmount() + "mB").withStyle(ChatFormatting.GOLD)
+                        ).append(Component.literal(" / ").withStyle(ChatFormatting.GRAY))
+                        .append(Component.literal(capacity + "mB").withStyle(ChatFormatting.DARK_GRAY)));
+            }
+        } else {
+            tooltip.add(Component.translatable("gui.goggles.fluid_container.capacity", capacity).withStyle(ChatFormatting.GRAY));
+        }
+    }
+}

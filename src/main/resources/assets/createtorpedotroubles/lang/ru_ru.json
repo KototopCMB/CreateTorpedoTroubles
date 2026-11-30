@@ -1,0 +1,306 @@
+{
+  "itemGroup.createtorpedotroubles": "Create: Torpedo Troubles",
+
+  "createtorpedotroubles.shell.tooltip.fuze": "Детонатор:",
+  "createtorpedotroubles.shell.tooltip.shift_for_info": "Удерживайте [Shift] для сводки",
+
+
+
+
+
+  "item.createtorpedotroubles.small_he_rocket": "Фугасная штурмовая ракета",
+  "item.createtorpedotroubles.small_he_rocket.tooltip": "ФУГАСНАЯ ШТУРМОВАЯ РАКЕТА",
+  "createtorpedotroubles.small_he_rocket.tooltip.summary": "Небольшая _фугасная_ ракета для поражения легких наземных целей и пехоты. Присоедините _взрыватель_ для детонации.",
+  "createtorpedotroubles.small_he_rocket.tooltip.condition1": "При детонации",
+  "createtorpedotroubles.small_he_rocket.tooltip.behaviour1": "Взрывается, нанося _высокий урон_ в _малом радиусе._",
+
+  "item.createtorpedotroubles.small_shrapnel_rocket": "Шрапнельная штурмовая ракета",
+  "item.createtorpedotroubles.small_shrapnel_rocket.tooltip": "ШРАПНЕЛЬНАЯ ШТУРМОВАЯ РАКЕТА",
+  "createtorpedotroubles.small_shrapnel_rocket.tooltip.summary": "Небольшая _шрапнельная_ ракета для поражения _пехоты и воздушных целей._ Присоедините _взрыватель_ для детонации.",
+  "createtorpedotroubles.small_shrapnel_rocket.tooltip.condition1": "При детонации",
+  "createtorpedotroubles.small_shrapnel_rocket.tooltip.behaviour1": "Выпускает _узкий конус шрапнели_ в своем направлении.",
+
+  "item.createtorpedotroubles.small_smoke_rocket": "Дымовая штурмовая ракета",
+  "item.createtorpedotroubles.small_smoke_rocket.tooltip": "ДЫМОВАЯ ШТУРМОВАЯ РАКЕТА",
+  "createtorpedotroubles.small_smoke_rocket.tooltip.summary": "Небольшая _дымовая_ ракета для создания _дымовых завес._ Присоедините _взрыватель_ для детонации.",
+  "createtorpedotroubles.small_smoke_rocket.tooltip.condition1": "При детонации",
+  "createtorpedotroubles.small_smoke_rocket.tooltip.behaviour1": "Создаёт _дымовую завесу_, которая _блокирует обзор._",
+
+  "item.createtorpedotroubles.small_liquid_rocket": "Жидкостная штурмовая ракета",
+  "item.createtorpedotroubles.small_liquid_rocket.tooltip": "ЖИДКОСТНАЯ ШТУРМОВАЯ РАКЕТА",
+  "createtorpedotroubles.small_liquid_rocket.tooltip.summary": "Небольшая _жидкостная_ ракета. Распространяет _жидкость_ при детонации.",
+  "createtorpedotroubles.small_liquid_rocket.tooltip.condition1": "При детонации",
+  "createtorpedotroubles.small_liquid_rocket.tooltip.behaviour1": "Выпускает _жидкость_ в области.",
+
+  "item.createtorpedotroubles.small_aphe_rocket": "Бронебойно-фугасная штурмовая ракета",
+  "item.createtorpedotroubles.small_aphe_rocket.tooltip": "БРОНЕБОЙНО-ФУГАСНАЯ ШТУРМОВАЯ РАКЕТА",
+  "createtorpedotroubles.small_aphe_rocket.tooltip.summary": "Небольшая _бронебойно-фугасная_ ракета. Пробивает, затем взрывается.",
+  "createtorpedotroubles.small_aphe_rocket.tooltip.condition1": "При детонации",
+  "createtorpedotroubles.small_aphe_rocket.tooltip.behaviour1": "Взрывается.",
+
+  "item.createtorpedotroubles.small_nethersteel_rocket": "Незерсталевая штурмовая ракета",
+  "item.createtorpedotroubles.small_nethersteel_rocket.tooltip": "НЕЗЕРСТАЛЕВАЯ ШТУРМОВАЯ РАКЕТА",
+  "createtorpedotroubles.small_nethersteel_rocket.tooltip.summary": "Небольшая _бронебойная_ ракета. Летит быстрее остальных, очень высокое пробитие.",
+
+
+
+
+
+  "item.createtorpedotroubles.small_he_torpedo": "Малая фугасная торпеда",
+  "item.createtorpedotroubles.small_he_torpedo.tooltip": "МАЛАЯ ФУГАСНАЯ ТОРПЕДА",
+  "createtorpedotroubles.small_he_torpedo.tooltip.summary": "Компактная _фугасная торпеда._ Двигатель работает _только под водой._ Удерживает _заданную глубину_ при активности.",
+  "createtorpedotroubles.small_he_torpedo.tooltip.condition1": "При детонации",
+  "createtorpedotroubles.small_he_torpedo.tooltip.behaviour1": "Взрывается, нанося _высокий урон_ в _малом радиусе._",
+
+
+
+
+
+  "item.createtorpedotroubles.small_he_bomb": "Малая фугасная бомба",
+  "item.createtorpedotroubles.small_he_bomb.tooltip": "МАЛАЯ ФУГАСНАЯ БОМБА",
+  "createtorpedotroubles.small_he_bomb.tooltip.summary": "_Свободнопадающая фугасная бомба._ Присоедините _взрыватель_ для детонации.",
+  "createtorpedotroubles.small_he_bomb.tooltip.condition1": "При детонации",
+  "createtorpedotroubles.small_he_bomb.tooltip.behaviour1": "Взрывается, нанося _высокий урон_ в _малом радиусе._",
+
+  "item.createtorpedotroubles.small_shrapnel_bomb": "Малая шрапнельная бомба",
+  "item.createtorpedotroubles.small_shrapnel_bomb.tooltip": "МАЛАЯ ШРАПНЕЛЬНАЯ БОМБА",
+  "createtorpedotroubles.small_shrapnel_bomb.tooltip.summary": "_Свободнопадающая шрапнельная бомба._ Присоедините _взрыватель_ для детонации.",
+  "createtorpedotroubles.small_shrapnel_bomb.tooltip.condition1": "При детонации",
+  "createtorpedotroubles.small_shrapnel_bomb.tooltip.behaviour1": "Выпускает _узкий конус шрапнели_ в своем направлении.",
+
+  "item.createtorpedotroubles.small_smoke_bomb": "Малая дымовая бомба",
+  "item.createtorpedotroubles.small_smoke_bomb.tooltip": "МАЛАЯ ДЫМОВАЯ БОМБА",
+  "createtorpedotroubles.small_smoke_bomb.tooltip.summary": "_Свободнопадающая дымовая бомба._ Создаёт _дымовую завесу_ при детонации.",
+  "createtorpedotroubles.small_smoke_bomb.tooltip.condition1": "При детонации",
+  "createtorpedotroubles.small_smoke_bomb.tooltip.behaviour1": "Создаёт _дымовую завесу_, которая _блокирует обзор._",
+
+  "item.createtorpedotroubles.small_liquid_bomb": "Малая жидкостная бомба",
+  "item.createtorpedotroubles.small_liquid_bomb.tooltip": "ЖИДКОСТНАЯ БОМБА",
+  "createtorpedotroubles.small_liquid_bomb.tooltip.summary": "_Свободнопадающая жидкостная бомба._ Распространяет _жидкость_ при детонации.",
+  "createtorpedotroubles.small_liquid_bomb.tooltip.condition1": "При детонации",
+  "createtorpedotroubles.small_liquid_bomb.tooltip.behaviour1": "Выпускает _жидкость_ в области.",
+
+  "item.createtorpedotroubles.small_aphe_bomb": "Малая бронебойно-разрывная бомба",
+  "item.createtorpedotroubles.small_aphe_bomb.tooltip": "БРОНЕБОЙНО-РАЗРЫВНАЯ БОМБА",
+  "createtorpedotroubles.small_aphe_bomb.tooltip.summary": "_Бронебойно-разрывная бомба._ Пробивает, затем взрывается.",
+  "createtorpedotroubles.small_aphe_bomb.tooltip.condition1": "При детонации",
+  "createtorpedotroubles.small_aphe_bomb.tooltip.behaviour1": "Взрывается.",
+
+
+
+
+
+  "item.createtorpedotroubles.small_he_warhead": "Малая фугасная боеголовка",
+  "createtorpedotroubles.small_he_warhead.tooltip": "МАЛАЯ ФУГАСНАЯ БОЕГОЛОВКА",
+  "createtorpedotroubles.small_he_warhead.tooltip.summary": "Компактный фугасный заряд. Используется для _малых боеприпасов._",
+
+  "item.createtorpedotroubles.small_shrapnel_warhead": "Малая шрапнельная боеголовка",
+  "createtorpedotroubles.small_shrapnel_warhead.tooltip": "МАЛАЯ ШРАПНЕЛЬНАЯ БОЕГОЛОВКА",
+  "createtorpedotroubles.small_shrapnel_warhead.tooltip.summary": "Компактный шрапнельный заряд. Используется для _малых боеприпасов._",
+
+  "item.createtorpedotroubles.small_smoke_warhead": "Малая дымовая боеголовка",
+  "createtorpedotroubles.small_smoke_warhead.tooltip": "МАЛАЯ ДЫМОВАЯ БОЕГОЛОВКА",
+  "createtorpedotroubles.small_smoke_warhead.tooltip.summary": "Компактный дымовой заряд. Используется для _малых боеприпасов._",
+
+  "item.createtorpedotroubles.small_liquid_warhead": "Малая жидкостная боеголовка",
+  "item.createtorpedotroubles.small_liquid_warhead.tooltip": "МАЛАЯ ЖИДКОСТНАЯ БОЕГОЛОВКА",
+  "createtorpedotroubles.small_liquid_warhead.tooltip.summary": "Компактный жидкостный заряд. Используется для _малых боеприпасов._",
+
+  "item.createtorpedotroubles.small_aphe_warhead": "Малая бронебойно-разрывная боеголовка",
+  "item.createtorpedotroubles.small_aphe_warhead.tooltip": "МАЛАЯ БРОНЕБОЙНО-РАЗРЫВНАЯ БОЕГОЛОВКА",
+  "createtorpedotroubles.small_aphe_warhead.tooltip.summary": "Компактный бронебойно-разрывной заряд. Используется для _малых боеприпасов._",
+
+  "item.createtorpedotroubles.incomplete_small_he_warhead": "Незавершённая малая фугасная боеголовка",
+  "item.createtorpedotroubles.incomplete_small_shrapnel_warhead": "Незавершённая малая шрапнельная боеголовка",
+  "item.createtorpedotroubles.incomplete_small_smoke_warhead": "Незавершённая малая дымовая боеголовка",
+  "item.createtorpedotroubles.incomplete_small_liquid_warhead": "Незавершённая малая жидкостная боеголовка",
+  "item.createtorpedotroubles.incomplete_small_aphe_warhead": "Незавершённая малая бронебойная боеголовка",
+
+  "item.createtorpedotroubles.incomplete_small_he_torpedo": "Незавершённая фугасная торпеда",
+
+
+
+
+
+  "block.createtorpedotroubles.small_munitions_holder": "Малый универсальный держатель",
+  "block.createtorpedotroubles.small_munitions_holder.tooltip": "МАЛЫЙ УНИВЕРСАЛЬНЫЙ ДЕРЖАТЕЛЬ",
+  "block.createtorpedotroubles.small_munitions_holder.tooltip.summary": "Позволяет _подвешивать и запускать_ штурмовые ракеты и малые бомбы. Требует _малые пилоны_.",
+
+  "block.createtorpedotroubles.quad_rocket_launcher": "Счетверенная ракетная установка",
+  "block.createtorpedotroubles.quad_rocket_launcher.tooltip": "СЧЕТВЕРЕННАЯ РАКЕТНАЯ УСТАНОВКА",
+  "block.createtorpedotroubles.quad_rocket_launcher.tooltip.summary": "Запускает _штурмовые ракеты_ с неплохой _начальной скоростью._ Отлично подходит для _наземных_ пусковых установок. Склейте полностью перед сборкой в штуковину.",
+  "block.createtorpedotroubles.quad_rocket_launcher.not_enough_space": "Недостаточно места для установки",
+
+  "item.createtorpedotroubles.small_munitions_connector": "Малый пилон",
+  "item.createtorpedotroubles.small_munitions_connector.tooltip": "МАЛЫЙ ПИЛОН",
+  "createtorpedotroubles.small_munitions_connector.tooltip.summary": "Компонент который _соединяет_ боеприпасы с держателем.",
+
+  "item.createtorpedotroubles.debug_bazooka": "Отладочная базука",
+  "createtorpedotroubles.debug_bazooka.tooltip": "ОТЛАДОЧНАЯ БАЗУКА",
+  "createtorpedotroubles.debug_bazooka.tooltip.summary": "Запускает любой боеприпас из инвентаря.",
+
+
+
+
+
+  "block.createtorpedotroubles.air_intake": "Воздухозаборник",
+  "block.createtorpedotroubles.air_intake.tooltip": "ВОЗДУХОЗАБОРНИК",
+  "block.createtorpedotroubles.air_intake.tooltip.summary": "Забирает из атмосферы _воздух_, который потом _сжимает_ помпа.",
+
+
+
+
+
+  "item.createtorpedotroubles.small_solid_fuel_tank": "Малый твердотопливный бак",
+  "item.createtorpedotroubles.incomplete_small_solid_fuel_tank": "Незавершённый малый твердотопливный бак",
+
+  "item.createtorpedotroubles.small_solid_fuel_tank_nitro": "Малый твердотопливный бак",
+  "item.createtorpedotroubles.incomplete_small_solid_fuel_tank_nitro": "Незавершённый малый твердотопливный бак",
+
+  "item.createtorpedotroubles.small_air_tank": "Малый воздушный бак",
+  "item.createtorpedotroubles.incomplete_small_air_tank": "Незавершённый малый воздушный бак",
+
+  "item.createtorpedotroubles.small_rocket_fins": "Малое оперение ракеты",
+  "item.createtorpedotroubles.incomplete_small_rocket_fins": "Незавершённое малое оперение ракеты",
+
+  "item.createtorpedotroubles.small_bomb_fins": "Малое оперение бомбы",
+  "item.createtorpedotroubles.incomplete_small_bomb_fins": "Незавершенное малое оперение бомбы",
+
+  "item.createtorpedotroubles.small_torpedo_thruster": "Двигательная установка малой торпеды",
+  "item.createtorpedotroubles.incomplete_small_torpedo_thruster": "Незавершенная двигательная установка малой торпеды",
+
+  "item.createtorpedotroubles.nitro_rocket_fuel": "Творческое Нитро-топливо",
+  "item.createtorpedotroubles.nitro_rocket_fuel.tooltip": "ТВОРЧЕСКОЕ НИТРО-ТОПЛИВО",
+  "item.createtorpedotroubles.nitro_rocket_fuel.tooltip.summary": "Высокомощное ракетное топливо. Существенно повышает _тягу._",
+  "item.createtorpedotroubles.nitro_rocket_fuel.tooltip.condition1": "Эффекты",
+  "item.createtorpedotroubles.nitro_rocket_fuel.tooltip.behaviour1": "Тяга +100%%",
+
+  "item.createtorpedotroubles.solid_rocket_fuel": "Твёрдое ракетное топливо",
+  "item.createtorpedotroubles.solid_rocket_fuel.tooltip": "ТВЁРДОЕ РАКЕТНОЕ ТОПЛИВО",
+  "createtorpedotroubles.solid_rocket_fuel.tooltip.summary": "_Спрессованное ракетное топливо._ Используется для крафта _компонентов ракет._ Только не суйте его в _печь._",
+  "item.createtorpedotroubles.solid_rocket_fuel_nitro": "Твёрдое ракетное топливо",
+  "item.createtorpedotroubles.solid_rocket_fuel_nitro.tooltip": "ТВЁРДОЕ РАКЕТНОЕ ТОПЛИВО",
+  "createtorpedotroubles.solid_rocket_fuel_nitro.tooltip.summary": "_Спрессованное ракетное топливо._ Используется для крафта _компонентов ракет._ Только не суйте его в _печь._",
+
+  "item.createtorpedotroubles.raw_rocket_fuel": "Сырое ракетное топливо",
+  "item.createtorpedotroubles.raw_rocket_fuel.tooltip": "СЫРОЕ РАКЕТНОЕ ТОПЛИВО",
+  "createtorpedotroubles.raw_rocket_fuel.tooltip.summary": "_Смесь компонентов топлива._ Слишком мягкое что бы называтся _твёрдым._",
+  "createtorpedotroubles.raw_rocket_fuel.tooltip.condition1": "Обработка",
+  "createtorpedotroubles.raw_rocket_fuel.tooltip.behaviour1": "Используйте _Механический пресс_ для сжатия в _Твёрдое ракетное топливо._",
+
+  "item.createtorpedotroubles.raw_rocket_fuel_nitro": "Сырое ракетное топливо",
+  "item.createtorpedotroubles.raw_rocket_fuel_nitro.tooltip": "СЫРОЕ РАКЕТНОЕ ТОПЛИВО",
+  "createtorpedotroubles.raw_rocket_fuel_nitro.tooltip.summary": "_Смесь компонентов топлива._ Слишком мягкое что бы называтся _твёрдым._",
+  "createtorpedotroubles.raw_rocket_fuel_nitro.tooltip.condition1": "Обработка",
+  "createtorpedotroubles.raw_rocket_fuel_nitro.tooltip.behaviour1": "Используйте _Механический пресс_ для сжатия в _Твёрдое ракетное топливо._",
+
+  "item.createtorpedotroubles.coal_dust": "Угольная пыль",
+
+  "item.createtorpedotroubles.square_iron_sheet": "Квадратный железный лист",
+  "item.createtorpedotroubles.long_iron_sheet": "Длинный железный лист",
+  "item.createtorpedotroubles.long_iron_sheet_pack": "Пачка длинных железных листов",
+  "item.createtorpedotroubles.launch_tube": "Пусковая труба",
+  "item.createtorpedotroubles.incomplete_launch_tube": "Незавершенная пусковая труба",
+
+  "item.createtorpedotroubles.brass_wire": "Латунная проволока",
+  "createtorpedotroubles.brass_wire.tooltip": "ЛАТУННАЯ ПРОВОЛОКА",
+  "createtorpedotroubles.brass_wire.tooltip.summary": "Используется для пайки железных деталей и в системах наведения.",
+
+  "gui.goggles.fluid_container": "Fluid Container:",
+  "gui.goggles.fluid_container.capacity": "Capacity: %s mB",
+  "fluid.createtorpedotroubles.compressed_air": "Сжатый воздух",
+
+
+
+
+
+  "item.createtorpedotroubles.gun_moist_nugget": "Мосин-Наган 5453",
+
+
+
+
+  "advancement.createtorpedotroubles.root": "Torpedo Troubles",
+  "advancement.createtorpedotroubles.root.desc": "Готовьтесь к грядущей войне",
+
+  "advancement.createtorpedotroubles.craft_rocket": "Ракетостроение",
+  "advancement.createtorpedotroubles.craft_rocket.desc": "Нет, она не полетит на луну",
+
+  "advancement.createtorpedotroubles.craft_bomb": "Бомбы пошли",
+  "advancement.createtorpedotroubles.craft_bomb.desc": "Маленькие но разрушительные",
+
+  "advancement.createtorpedotroubles.rocket_collector": "Рой шершней",
+  "advancement.createtorpedotroubles.rocket_collector.desc": "Теперь запусти их всех в кого нибудь",
+
+  "advancement.createtorpedotroubles.furnace_explosion": "Упс",
+  "advancement.createtorpedotroubles.furnace_explosion.desc": "Похоже, что это топливо лишь для ракет",
+
+  "advancement.createtorpedotroubles.potato_rocket": "Ракетная готовка",
+  "advancement.createtorpedotroubles.potato_rocket.desc": "Поджарьте картошку выхлопом ракеты",
+
+  "advancement.createtorpedotroubles.gun_moist_nugget": "1.0.27_X5180",
+  "advancement.createtorpedotroubles.gun_moist_nugget.desc": "Кто знает тот знает...",
+
+
+
+
+
+  "death.attack.small_rocket": "%1$s был уничтожен ракетным ударом",
+  "death.attack.small_rocket.player": "%1$s был поражен ракетой от %2$s",
+  "death.attack.small_bomb": "%1$s поймал бомбу",
+  "death.attack.small_bomb.player": "%1$s поймал бомбу от %2$s",
+  "death.attack.small_torpedo": "%1$s перепутал себя с кораблем и поймал торпеду",
+  "death.attack.small_torpedo.player": "%1$s взорвало торпедой, запущенной %2$s",
+
+
+
+
+
+  "createtorpedotroubles.subtitle.rocket_engine": "Рёв ракетного двигателя",
+
+  "createtorpedotroubles.configuration.title": "Create: Torpedo Troubles Configs",
+  "createtorpedotroubles.configuration.section.createtorpedotroubles.common.toml": "Create: Torpedo Troubles Configs",
+  "createtorpedotroubles.configuration.section.createtorpedotroubles.common.toml.title": "Create: Torpedo Troubles Configs",
+
+  "createtorpedotroubles.config.sounds": "Настройки звука",
+
+  "createtorpedotroubles.config.rocketEngineVolume": "Коэффициент громкости ракетного двигателя",
+  "createtorpedotroubles.config.rocketEngineMaxDistance": "Приблизительное максимальное расстояние звука ракетного двигателя",
+  "createtorpedotroubles.config.rocketEngineMaxPitch": "Максимальная высота звука ракетного двигателя",
+  "createtorpedotroubles.config.rocketEngineMinPitch": "Минимальная высота звука ракетного двигателя",
+
+
+
+  "createtorpedotroubles.config.launchers": "Пусковые установки",
+
+  "createtorpedotroubles.config.bazooka": "Дебаг базука",
+
+  "createtorpedotroubles.config.bazookaSpread": "Разброс, градусы",
+  "createtorpedotroubles.config.bazookaRocketSpeed": "Начальная скорость ракет, м/с",
+  "createtorpedotroubles.config.bazookaTorpedoSpeed": "Начальная скорость торпед, м/с",
+  "createtorpedotroubles.config.Скорость базукабомб": "Начальная скорость бомб, м/с",
+  "createtorpedotroubles.config.bazookaKnockback": "Сила отбрасывания, применяемая к игроку при выстреле",
+  "createtorpedotroubles.config.bazookaCooldown": "Перезарядка ракет и торпед, тики",
+  "createtorpedotroubles.config.bazookaBombCooldown": "Перезарядка бомб, тики",
+
+  "createtorpedotroubles.config.quadRocketLauncher": "Счетверенная ракетная установка",
+
+  "createtorpedotroubles.config.quadRocketLauncherSpread": "Разброс, градусы",
+  "createtorpedotroubles.config.quadRocketLauncherContraptionSpread": "Если false, разброс применяется только к начальной скорости",
+  "createtorpedotroubles.config.quadRocketLauncherVelocity": "Начальная скорость ракет, м/с",
+  "createtorpedotroubles.config.quadRocketLauncherCooldown": "Время между выстрелами, тики",
+
+  "createtorpedotroubles.config.smallHolderLauncher": "Малый пилон",
+
+  "createtorpedotroubles.config.smallHolderSpread": "Разброс, градусы",
+  "createtorpedotroubles.config.smallHolderContraptionSpread": "Если false, разброс применяется только к начальной скорости",
+  "createtorpedotroubles.config.smallHolderVelocity": "Начальная скорость ракет и торпед, м/с",
+
+  "createtorpedotroubles.config.munitions": "Боеприпасы",
+
+  "createtorpedotroubles.config.smallRoquets": "Штурмовые ракеты",
+
+  "createtorpedotroubles.config.smallRocketsAcceleration": "Ускорение, м/тик^2",
+  "createtorpedotroubles.config.smallRocketsBurnTime": "Время горения, тики",
+  "createtorpedotroubles.config.smallRocketsNitroBoost": "Коэффициент ускорения нитро-топлива",
+  "createtorpedotroubles.config.exhaustDamage": "Урон от двигателя ракеты"
+}

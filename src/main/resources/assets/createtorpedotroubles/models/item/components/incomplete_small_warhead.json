@@ -1,0 +1,89 @@
+{
+	"format_version": "1.21.11",
+	"credit": "Made with Blockbench",
+	"textures": {
+		"1": "#1",
+		"2": "#2"
+	},
+	"elements": [
+		{
+			"from": [5, 5, 8],
+			"to": [11, 11, 14],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 0, 17]},
+			"faces": {
+				"east": {"uv": [10, 0, 16, 6], "rotation": 180, "texture": "#2"},
+				"south": {"uv": [10, 10, 16, 16], "texture": "#2"},
+				"west": {"uv": [10, 0, 16, 6], "texture": "#2"},
+				"up": {"uv": [10, 0, 16, 6], "rotation": 90, "texture": "#2"},
+				"down": {"uv": [10, 0, 16, 6], "rotation": 270, "texture": "#2"}
+			}
+		},
+		{
+			"from": [6, 6, 1],
+			"to": [10, 10, 2],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 0, 17]},
+			"faces": {
+				"north": {"uv": [1, 1, 5, 5], "texture": "#1"},
+				"east": {"uv": [1, 1, 2, 5], "texture": "#1"},
+				"west": {"uv": [4, 1, 5, 5], "texture": "#1"},
+				"up": {"uv": [5, 2, 1, 1], "texture": "#1"},
+				"down": {"uv": [5, 4, 1, 5], "texture": "#1"}
+			}
+		},
+		{
+			"from": [5, 5, 2],
+			"to": [11, 11, 8],
+			"rotation": {"angle": 0, "axis": "y", "origin": [5, 5, 2]},
+			"faces": {
+				"north": {"uv": [0, 0, 6, 6], "texture": "#1"},
+				"east": {"uv": [10, 0, 16, 6], "rotation": 180, "texture": "#1"},
+				"west": {"uv": [10, 0, 16, 6], "texture": "#1"},
+				"up": {"uv": [10, 0, 16, 6], "rotation": 90, "texture": "#1"},
+				"down": {"uv": [10, 0, 16, 6], "rotation": 270, "texture": "#1"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [90, 0, 0],
+			"translation": [0, -2, 0],
+			"scale": [0.5, 0.5, 0.5]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [90, 0, 0],
+			"translation": [0, -2, 0],
+			"scale": [0.5, 0.5, 0.5]
+		},
+		"firstperson_righthand": {
+			"rotation": [15, 20, 0],
+			"translation": [2.5, 0, 0],
+			"scale": [0.75, 0.75, 0.75]
+		},
+		"firstperson_lefthand": {
+			"rotation": [15, 20, 0],
+			"translation": [2.5, 0, 0],
+			"scale": [0.75, 0.75, 0.75]
+		},
+		"ground": {
+			"rotation": [-90, 90, 0],
+			"translation": [0, 0.5, 0],
+			"scale": [0.5, 0.5, 0.5]
+		},
+		"gui": {
+			"rotation": [120, 0, 45]
+		},
+		"fixed": {
+			"rotation": [0, -90, 0],
+			"scale": [0.5, 0.5, 0.5]
+		}
+	},
+	"groups": [
+		{
+			"name": "warhead",
+			"origin": [0, 0, 0],
+			"scope": 0,
+			"color": 0,
+			"children": [0, 1, 2]
+		}
+	]
+}

@@ -1,0 +1,33 @@
+{
+  "parent": "createtorpedotroubles:root",
+  "display": {
+    "icon": {
+      "id": "createtorpedotroubles:small_he_rocket"
+    },
+    "title": {
+      "translate": "advancement.createtorpedotroubles.craft_rocket"
+    },
+    "description": {
+      "translate": "advancement.createtorpedotroubles.craft_rocket.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "craft_rocket": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#createtorpedotroubles:small_rocket"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    ["craft_rocket"]
+  ]
+}

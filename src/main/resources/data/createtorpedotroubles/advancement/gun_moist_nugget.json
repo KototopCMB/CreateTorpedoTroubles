@@ -1,0 +1,33 @@
+{
+  "parent": "createtorpedotroubles:root",
+  "display": {
+    "icon": {
+      "id": "createtorpedotroubles:achievement_icon_questionmark"
+    },
+    "title": {
+      "translate": "advancement.createtorpedotroubles.gun_moist_nugget"
+    },
+    "description": {
+      "translate": "advancement.createtorpedotroubles.gun_moist_nugget.desc"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "criteria": {
+    "gun_moist_nugget": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "createtorpedotroubles:gun_moist_nugget"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    ["gun_moist_nugget"]
+  ]
+}
