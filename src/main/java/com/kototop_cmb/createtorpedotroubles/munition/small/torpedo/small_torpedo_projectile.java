@@ -5,6 +5,9 @@ import com.kototop_cmb.createtorpedotroubles.mixin.fuze_accessor;
 import com.kototop_cmb.createtorpedotroubles.munition.GuidedFuzeHandler;
 import com.kototop_cmb.createtorpedotroubles.munition.ctt_damage_source;
 
+import net.minecraft.network.syncher.EntityDataAccessor;
+import net.minecraft.network.syncher.EntityDataSerializers;
+import net.minecraft.network.syncher.SynchedEntityData;
 import net.minecraft.world.item.ItemStack;
 import rbasamoyai.createbigcannons.munitions.big_cannon.FuzedBigCannonProjectile;
 import rbasamoyai.createbigcannons.munitions.big_cannon.config.BigCannonFuzePropertiesComponent;
@@ -26,10 +29,28 @@ import javax.annotation.Nonnull;
 
 public abstract class small_torpedo_projectile extends FuzedBigCannonProjectile {
 
+    private static final EntityDataAccessor<Integer> TARGET_DEPTH =
+            SynchedEntityData.defineId(small_torpedo_projectile.class, EntityDataSerializers.INT);
+
     protected int burnTicks = 0;
 
     protected small_torpedo_projectile(EntityType<? extends FuzedBigCannonProjectile> type, Level level) {
         super(type, level);
+    }
+
+    @Override
+    protected void defineSynchedData(SynchedEntityData.Builder builder) {
+        super.defineSynchedData(builder);
+        builder.define(TARGET_DEPTH, -1);
+    }
+
+    public void setTargetDepth(int depth) {
+        this.entityData.set(TARGET_DEPTH, depth);
+    }
+
+    public double getTargetDepth() {
+        int customDepth = this.entityData.get(TARGET_DEPTH);
+        return customDepth > 0 ? customDepth : 2;
     }
 
     @Override
@@ -43,7 +64,7 @@ public abstract class small_torpedo_projectile extends FuzedBigCannonProjectile 
             double acceleration = props.acceleration();
             force = force.add(direction.scale(acceleration));
 
-            double targetDepth = getTorpedoProperties().targetDepth();
+            double targetDepth = this.getTargetDepth();
             int surfaceY = this.getSurfaceY();
             double targetY = surfaceY - targetDepth;
             double currentY = this.getY();
@@ -140,12 +161,16 @@ public abstract class small_torpedo_projectile extends FuzedBigCannonProjectile 
     public void addAdditionalSaveData(CompoundTag tag) {
         super.addAdditionalSaveData(tag);
         tag.putInt("BurnTicks", burnTicks);
+        tag.putInt("TargetDepth", this.entityData.get(TARGET_DEPTH));
     }
 
     @Override
     public void readAdditionalSaveData(CompoundTag tag) {
         super.readAdditionalSaveData(tag);
         burnTicks = tag.getInt("BurnTicks");
+        if (tag.contains("TargetDepth")) {
+            this.entityData.set(TARGET_DEPTH, tag.getInt("TargetDepth"));
+        }
     }
 
     @Override

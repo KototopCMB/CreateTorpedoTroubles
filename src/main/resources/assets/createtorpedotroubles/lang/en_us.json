@@ -53,6 +53,9 @@
   "createtorpedotroubles.small_he_torpedo.tooltip.condition1": "On Detonation",
   "createtorpedotroubles.small_he_torpedo.tooltip.behaviour1": "Explodes, dealing _high damage_ in a _small radius._",
 
+  "gui.createtorpedotroubles.set_torpedo_depth.depth": "Target Depth: %s m",
+  "item.createtorpedotroubles.torpedo.tooltip.depth": "Target Depth: %s m",
+
 
 
 

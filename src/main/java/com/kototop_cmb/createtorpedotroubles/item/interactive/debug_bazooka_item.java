@@ -247,6 +247,10 @@ public class debug_bazooka_item extends Item implements CustomArmPoseItem {
                     if (projectileType == null) continue;
                     small_torpedo_projectile projectile = (small_torpedo_projectile) projectileType.create(level);
 
+                    if (stack.has(ctt_data_components.TORPEDO_DEPTH.get())) {
+                        projectile.setTargetDepth(stack.get(ctt_data_components.TORPEDO_DEPTH.get()));
+                    }
+
                     Vec3 playerVel = player.getDeltaMovement();
                     Vec3 look = player.getLookAngle();
                     Vec3 futurePos = player.getEyePosition().add(playerVel).add(look.scale(0.75));

@@ -52,6 +52,9 @@
   "createtorpedotroubles.small_he_torpedo.tooltip.condition1": "При детонации",
   "createtorpedotroubles.small_he_torpedo.tooltip.behaviour1": "Взрывается, нанося _высокий урон_ в _малом радиусе._",
 
+  "gui.createtorpedotroubles.set_torpedo_depth.depth": "Глубина хода: %s бл.",
+  "item.createtorpedotroubles.torpedo.tooltip.depth": "Заданная глубина: %s бл.",
+
 
 
 

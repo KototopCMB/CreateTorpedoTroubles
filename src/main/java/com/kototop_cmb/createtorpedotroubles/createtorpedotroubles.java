@@ -13,6 +13,7 @@ import com.kototop_cmb.createtorpedotroubles.client.ctt_creative_tab;
 import com.kototop_cmb.createtorpedotroubles.index.ctt_block_entity_types;
 import com.kototop_cmb.createtorpedotroubles.index.ctt_data_components;
 import com.kototop_cmb.createtorpedotroubles.index.ctt_entity_types;
+import com.kototop_cmb.createtorpedotroubles.index.ctt_menu_types;
 import com.kototop_cmb.createtorpedotroubles.item.interactive.debug_bazooka_item;
 import com.kototop_cmb.createtorpedotroubles.item.munitions.small.bomb.*;
 import com.kototop_cmb.createtorpedotroubles.item.munitions.small.rocket.*;
@@ -165,6 +166,7 @@ public class createtorpedotroubles {
     public createtorpedotroubles(IEventBus modEventBus, ModContainer modContainer) {
         ctt_registrate.REGISTRATE.registerEventListeners(modEventBus);
         ctt_entity_types.register();
+        ctt_menu_types.register();
 
         modEventBus.addListener(this::commonSetup);
         BLOCKS.register(modEventBus);

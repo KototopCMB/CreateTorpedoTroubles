@@ -13,6 +13,5 @@
   "deflection": 0.0,
   "explosive_power": 5.0,
   "acceleration": 0.15,
-  "burn_time": 900,
-  "target_depth": 2.0
+  "burn_time": 900
 }

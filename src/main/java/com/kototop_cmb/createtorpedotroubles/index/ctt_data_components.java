@@ -21,5 +21,11 @@ public class ctt_data_components {
                     .networkSynchronized(ByteBufCodecs.BOOL)
                     .build());
 
+    public static final DeferredHolder<DataComponentType<?>, DataComponentType<Integer>> TORPEDO_DEPTH =
+            DATA_COMPONENTS.register("torpedo_depth", () -> DataComponentType.<Integer>builder()
+                    .persistent(Codec.INT)
+                    .networkSynchronized(ByteBufCodecs.VAR_INT)
+                    .build());
+
     public static void register() {}
 }

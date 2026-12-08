@@ -8,6 +8,5 @@ public record small_torpedo_properties(
         EntityDamagePropertiesComponent damage,
         float explosivePower,
         double acceleration,
-        int burnTime,
-        double targetDepth
+        int burnTime
 ) {}

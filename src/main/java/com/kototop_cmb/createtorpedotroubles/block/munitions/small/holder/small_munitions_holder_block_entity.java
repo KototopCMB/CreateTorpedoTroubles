@@ -8,6 +8,7 @@ import com.kototop_cmb.createtorpedotroubles.index.ctt_entity_types;
 import com.kototop_cmb.createtorpedotroubles.munition.small.bomb.small_liquid_bomb_projectile;
 import com.kototop_cmb.createtorpedotroubles.munition.small.rocket.small_liquid_rocket_projectile;
 import com.kototop_cmb.createtorpedotroubles.munition.small.rocket.small_rocket_projectile;
+import com.kototop_cmb.createtorpedotroubles.munition.small.torpedo.small_torpedo_projectile;
 import com.simibubi.create.AllItems;
 import com.simibubi.create.foundation.blockEntity.SmartBlockEntity;
 import com.simibubi.create.foundation.blockEntity.behaviour.BlockEntityBehaviour;
@@ -18,7 +19,6 @@ import dev.ryanhcode.sable.sublevel.ServerSubLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
-import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.item.Items;
@@ -500,6 +500,11 @@ public class small_munitions_holder_block_entity extends SmartBlockEntity implem
             if (projectile instanceof small_rocket_projectile rocketProjectile) {
                 rocketProjectile.setNitroFuel(true);
             }
+        }
+
+        if (isTorpedo && projectile instanceof small_torpedo_projectile torpedoProjectile
+                && munitionStack.has(ctt_data_components.TORPEDO_DEPTH.get())) {
+            torpedoProjectile.setTargetDepth(munitionStack.get(ctt_data_components.TORPEDO_DEPTH.get()));
         }
 
         if (projectile instanceof small_liquid_rocket_projectile liquid) {
