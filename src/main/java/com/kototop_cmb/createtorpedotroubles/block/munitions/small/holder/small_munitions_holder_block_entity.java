@@ -477,9 +477,13 @@ public class small_munitions_holder_block_entity extends SmartBlockEntity implem
 //            projectileVelocity = contraptionComponent.add(baseVelocity);
 //        }
 
+        boolean isTorpedo = isSmallTorpedo(munitionStack);
+
         Vec3 projectileVelocity;
         if (isBomb) {
             projectileVelocity = Vec3.ZERO;
+        } else if (isTorpedo) {
+            projectileVelocity = spreadDir.scale(2.5/20);
         } else {
             projectileVelocity = spreadDir.scale(Config.server().smallHolderVelocity.get()/20);
         }
@@ -494,7 +498,6 @@ public class small_munitions_holder_block_entity extends SmartBlockEntity implem
             }
         }
 
-        boolean isTorpedo = isSmallTorpedo(munitionStack);
         if (!isBomb && !isTorpedo && munitionStack.has(ctt_data_components.NITRO_FUEL.get()) &&
                 munitionStack.getOrDefault(ctt_data_components.NITRO_FUEL.get(), false)) {
             if (projectile instanceof small_rocket_projectile rocketProjectile) {

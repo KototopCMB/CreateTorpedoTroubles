@@ -27,7 +27,7 @@ public class CTTConfigServer extends ConfigBase {
 
     public final ConfigFloat smallHolderSpread = f(1.25f, 0.0f, 180.0f, "smallHolderSpread", configLang.smallHolderSpread);
 //    public final ConfigBool smallHolderContraptionSpread = b(true, "smallHolderContraptionSpread", configLang.smallHolderContraptionSpread);
-    public final ConfigFloat smallHolderVelocity = f(2.5f, 0.0f, 1000.0f, "smallHolderVelocity", configLang.smallHolderVelocity);
+    public final ConfigFloat smallHolderVelocity = f(25.0f, 0.0f, 1000.0f, "smallHolderVelocity", configLang.smallHolderVelocity);
 
 
 
@@ -36,7 +36,7 @@ public class CTTConfigServer extends ConfigBase {
     public final ConfigGroup smallRockets = group(1, "smallRockets", "Strike Rockets");
 
     public final ConfigFloat smallRocketsAcceleration = f(0.25f, 0.0f, 5.0f, "smallRocketsAcceleration", "Acceleration, m/tick^2");
-    public final ConfigInt smallRocketsBurnTime = i(20, 5, 200, "smallRocketsBurnTime", "Burn time, ticks");
+    public final ConfigInt smallRocketsBurnTime = i(15, 5, 200, "smallRocketsBurnTime", "Burn time, ticks");
     public final ConfigInt smallRocketsNitroBoost = i(2, 1, 5, "smallRocketsNitroBoost", "Nitro fuel acceleration multiplier");
     public final ConfigBool exhaustDamage = b(true, "exhaustDamage", "Does rockets do damage when launched");
 
