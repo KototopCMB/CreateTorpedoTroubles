@@ -1,9 +1,8 @@
 {
   "type": "create:sequenced_assembly",
   "ingredient": {
-    "item": "createtorpedotroubles:square_iron_sheet"
+    "item": "createtorpedotroubles:iron_base_small_warhead"
   },
-  "loops": 1,
   "results": [
     {
       "id": "createtorpedotroubles:small_aphe_warhead"
@@ -13,28 +12,12 @@
     {
       "type": "create:deploying",
       "ingredients": [
-        { "item": "createtorpedotroubles:incomplete_small_aphe_warhead" },
-        { "item": "createbigcannons:cast_iron_ingot" }
-      ],
-      "results": [
-        { "id": "createtorpedotroubles:incomplete_small_aphe_warhead" }
-      ]
-    },
-    {
-      "type": "create:deploying",
-      "ingredients": [
-        { "item": "createtorpedotroubles:incomplete_small_aphe_warhead" },
-        { "item": "create:iron_sheet" }
-      ],
-      "results": [
-        { "id": "createtorpedotroubles:incomplete_small_aphe_warhead" }
-      ]
-    },
-    {
-      "type": "create:deploying",
-      "ingredients": [
-        { "item": "createtorpedotroubles:incomplete_small_aphe_warhead" },
-        { "item": "createbigcannons:guncotton" }
+        {
+          "item": "createtorpedotroubles:incomplete_small_aphe_warhead"
+        },
+        {
+          "item": "createbigcannons:guncotton"
+        }
       ],
       "results": [
         { "id": "createtorpedotroubles:incomplete_small_aphe_warhead" }
@@ -43,10 +26,43 @@
     {
       "type": "create:pressing",
       "ingredients": [
-        { "item": "createtorpedotroubles:incomplete_small_aphe_warhead" }
+        {
+          "item": "createtorpedotroubles:incomplete_small_aphe_warhead"
+        }
       ],
       "results": [
-        { "id": "createtorpedotroubles:incomplete_small_aphe_warhead" }
+        {
+          "id": "createtorpedotroubles:incomplete_small_aphe_warhead"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createtorpedotroubles:incomplete_small_aphe_warhead"
+        },
+        {
+          "item": "createbigcannons:cast_iron_ingot"
+        }
+      ],
+      "results": [
+        {
+          "id": "createtorpedotroubles:incomplete_small_aphe_warhead"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "createtorpedotroubles:incomplete_small_aphe_warhead"
+        }
+      ],
+      "results": [
+        {
+          "id": "createtorpedotroubles:small_aphe_warhead"
+        }
       ]
     }
   ],

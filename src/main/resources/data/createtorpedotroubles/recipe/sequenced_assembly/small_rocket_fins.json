@@ -11,19 +11,6 @@
   ],
   "sequence": [
     {
-      "type": "create:cutting",
-      "ingredients": [
-        {
-          "item": "createtorpedotroubles:incomplete_small_rocket_fins"
-        }
-      ],
-      "results": [
-        {
-          "id": "createtorpedotroubles:incomplete_small_rocket_fins"
-        }
-      ]
-    },
-    {
       "type": "create:pressing",
       "ingredients": [
         {
@@ -33,6 +20,19 @@
       "results": [
         {
           "id": "createtorpedotroubles:small_rocket_fins"
+        }
+      ]
+    },
+    {
+      "type": "create:cutting",
+      "ingredients": [
+        {
+          "item": "createtorpedotroubles:incomplete_small_rocket_fins"
+        }
+      ],
+      "results": [
+        {
+          "id": "createtorpedotroubles:incomplete_small_rocket_fins"
         }
       ]
     }

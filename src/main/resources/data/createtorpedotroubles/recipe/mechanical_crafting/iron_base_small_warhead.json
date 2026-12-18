@@ -1,0 +1,21 @@
+{
+  "type": "create:mechanical_crafting",
+  "accept_mirrored": true,
+  "category": "misc",
+  "key": {
+    "L": {
+      "item": "createtorpedotroubles:long_iron_sheet"
+    },
+    "S": {
+      "item": "createtorpedotroubles:square_iron_sheet"
+    }
+  },
+  "pattern": [
+    "LLL",
+    " S "
+  ],
+  "result": {
+    "count": 1,
+    "id": "createtorpedotroubles:iron_base_small_warhead"
+  }
+}

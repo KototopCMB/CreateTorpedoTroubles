@@ -146,6 +146,7 @@ public class createtorpedotroubles {
     public static final DeferredItem<Item> LONG_IRON_SHEET_PACK = ITEMS.register("long_iron_sheet_pack", () -> new Item(new Item.Properties().stacksTo(16)));
     public static final DeferredItem<Item> LAUNCH_TUBE = ITEMS.registerSimpleItem("launch_tube", new Item.Properties().stacksTo(16));
     public static final DeferredItem<Item> INCOMPLETE_LAUNCH_TUBE = ITEMS.registerSimpleItem("incomplete_launch_tube", new Item.Properties().stacksTo(1));
+    public static final DeferredItem<Item> IRON_BASE_SMALL_WARHEAD = ITEMS.registerSimpleItem("iron_base_small_warhead", new Item.Properties().stacksTo(4));
 
     public static final DeferredItem<Item> RAW_ROCKET_FUEL = ITEMS.register("raw_rocket_fuel", () -> new Item(new Item.Properties().stacksTo(64)));
     public static final DeferredItem<Item> RAW_ROCKET_FUEL_NITRO = ITEMS.register("raw_rocket_fuel_nitro", () -> new Item(new Item.Properties().stacksTo(64)));

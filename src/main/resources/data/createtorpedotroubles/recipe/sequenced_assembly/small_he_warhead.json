@@ -1,7 +1,7 @@
 {
   "type": "create:sequenced_assembly",
   "ingredient": {
-    "item": "createtorpedotroubles:square_iron_sheet"
+    "item": "createtorpedotroubles:iron_base_small_warhead"
   },
   "results": [
     {
@@ -16,23 +16,7 @@
           "item": "createtorpedotroubles:incomplete_small_he_warhead"
         },
         {
-          "item": "createbigcannons:guncotton"
-        }
-      ],
-      "results": [
-        {
-          "id": "createtorpedotroubles:incomplete_small_he_warhead"
-        }
-      ]
-    },
-    {
-      "type": "create:deploying",
-      "ingredients": [
-        {
-          "item": "createtorpedotroubles:incomplete_small_he_warhead"
-        },
-        {
-          "item": "createbigcannons:guncotton"
+          "item": "createbigcannons:packed_guncotton"
         }
       ],
       "results": [
@@ -61,7 +45,7 @@
           "item": "createtorpedotroubles:incomplete_small_he_warhead"
         },
         {
-          "item": "create:iron_sheet"
+          "item": "createtorpedotroubles:square_iron_sheet"
         }
       ],
       "results": [

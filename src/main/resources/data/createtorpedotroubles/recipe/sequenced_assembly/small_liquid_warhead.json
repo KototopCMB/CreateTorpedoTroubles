@@ -1,9 +1,8 @@
 {
   "type": "create:sequenced_assembly",
   "ingredient": {
-    "item": "createtorpedotroubles:square_iron_sheet"
+    "item": "createtorpedotroubles:iron_base_small_warhead"
   },
-  "loops": 1,
   "results": [
     {
       "id": "createtorpedotroubles:small_liquid_warhead"
@@ -13,18 +12,12 @@
     {
       "type": "create:deploying",
       "ingredients": [
-        { "item": "createtorpedotroubles:incomplete_small_liquid_warhead" },
-        { "item": "create:fluid_pipe" }
-      ],
-      "results": [
-        { "id": "createtorpedotroubles:incomplete_small_liquid_warhead" }
-      ]
-    },
-    {
-      "type": "create:deploying",
-      "ingredients": [
-        { "item": "createtorpedotroubles:incomplete_small_liquid_warhead" },
-        { "item": "create:iron_sheet" }
+        {
+          "item": "createtorpedotroubles:incomplete_small_liquid_warhead"
+        },
+        {
+          "item": "create:fluid_pipe"
+        }
       ],
       "results": [
         { "id": "createtorpedotroubles:incomplete_small_liquid_warhead" }
@@ -33,10 +26,43 @@
     {
       "type": "create:pressing",
       "ingredients": [
-        { "item": "createtorpedotroubles:incomplete_small_liquid_warhead" }
+        {
+          "item": "createtorpedotroubles:incomplete_small_liquid_warhead"
+        }
       ],
       "results": [
-        { "id": "createtorpedotroubles:incomplete_small_liquid_warhead" }
+        {
+          "id": "createtorpedotroubles:incomplete_small_liquid_warhead"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createtorpedotroubles:incomplete_small_liquid_warhead"
+        },
+        {
+          "item": "createtorpedotroubles:square_iron_sheet"
+        }
+      ],
+      "results": [
+        {
+          "id": "createtorpedotroubles:incomplete_small_liquid_warhead"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "createtorpedotroubles:incomplete_small_liquid_warhead"
+        }
+      ],
+      "results": [
+        {
+          "id": "createtorpedotroubles:small_liquid_warhead"
+        }
       ]
     }
   ],

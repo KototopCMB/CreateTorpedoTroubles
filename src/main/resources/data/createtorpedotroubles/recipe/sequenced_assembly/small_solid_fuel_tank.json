@@ -3,60 +3,13 @@
   "ingredient": {
     "item": "createtorpedotroubles:square_iron_sheet"
   },
+  "loops": 2,
   "results": [
     {
       "id": "createtorpedotroubles:small_solid_fuel_tank"
     }
   ],
   "sequence": [
-    {
-      "type": "create:deploying",
-      "ingredients": [
-        {
-          "item": "createtorpedotroubles:incomplete_small_solid_fuel_tank"
-        },
-        {
-          "item": "createtorpedotroubles:solid_rocket_fuel"
-        }
-      ],
-      "results": [
-        {
-          "id": "createtorpedotroubles:incomplete_small_solid_fuel_tank"
-        }
-      ]
-    },
-    {
-      "type": "create:deploying",
-      "ingredients": [
-        {
-          "item": "createtorpedotroubles:incomplete_small_solid_fuel_tank"
-        },
-        {
-          "item": "createtorpedotroubles:solid_rocket_fuel"
-        }
-      ],
-      "results": [
-        {
-          "id": "createtorpedotroubles:incomplete_small_solid_fuel_tank"
-        }
-      ]
-    },
-    {
-      "type": "create:deploying",
-      "ingredients": [
-        {
-          "item": "createtorpedotroubles:incomplete_small_solid_fuel_tank"
-        },
-        {
-          "item": "createtorpedotroubles:solid_rocket_fuel"
-        }
-      ],
-      "results": [
-        {
-          "id": "createtorpedotroubles:incomplete_small_solid_fuel_tank"
-        }
-      ]
-    },
     {
       "type": "create:deploying",
       "ingredients": [
@@ -82,7 +35,52 @@
       ],
       "results": [
         {
-          "id": "createtorpedotroubles:small_solid_fuel_tank"
+          "id": "createtorpedotroubles:incomplete_small_solid_fuel_tank"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createtorpedotroubles:incomplete_small_solid_fuel_tank"
+        },
+        {
+          "item": "createtorpedotroubles:solid_rocket_fuel"
+        }
+      ],
+      "results": [
+        {
+          "id": "createtorpedotroubles:incomplete_small_solid_fuel_tank"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createtorpedotroubles:incomplete_small_solid_fuel_tank"
+        },
+        {
+          "item": "createtorpedotroubles:solid_rocket_fuel"
+        }
+      ],
+      "results": [
+        {
+          "id": "createtorpedotroubles:incomplete_small_solid_fuel_tank"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "createtorpedotroubles:incomplete_small_solid_fuel_tank"
+        }
+      ],
+      "results": [
+        {
+          "id": "createtorpedotroubles:incomplete_small_solid_fuel_tank"
         }
       ]
     }

@@ -1,7 +1,7 @@
 {
   "type": "create:sequenced_assembly",
   "ingredient": {
-    "item": "createtorpedotroubles:square_iron_sheet"
+    "item": "createtorpedotroubles:iron_base_small_warhead"
   },
   "results": [
     {
@@ -16,7 +16,7 @@
           "item": "createtorpedotroubles:incomplete_small_shrapnel_warhead"
         },
         {
-          "item": "createbigcannons:shot_balls"
+          "item": "minecraft:gunpowder"
         }
       ],
       "results": [
@@ -48,7 +48,7 @@
           "item": "createtorpedotroubles:incomplete_small_shrapnel_warhead"
         },
         {
-          "item": "minecraft:gunpowder"
+          "item": "createbigcannons:shot_balls"
         }
       ],
       "results": [
@@ -64,7 +64,7 @@
           "item": "createtorpedotroubles:incomplete_small_shrapnel_warhead"
         },
         {
-          "item": "create:iron_sheet"
+          "item": "createtorpedotroubles:square_iron_sheet"
         }
       ],
       "results": [

@@ -152,7 +152,8 @@ public class ctt_creative_tab {
         items.add(new ItemStack(createtorpedotroubles.LONG_IRON_SHEET_PACK.get()));
         items.add(new ItemStack(createtorpedotroubles.LAUNCH_TUBE.get()));
         items.add(new ItemStack(createtorpedotroubles.BRASS_WIRE.get()));
-        for (int i = 0; i < 1; i++) items.add(ItemStack.EMPTY);
+        items.add(new ItemStack(createtorpedotroubles.IRON_BASE_SMALL_WARHEAD.get()));
+        for (int i = 0; i < 0; i++) items.add(ItemStack.EMPTY);
 
         for (ItemStack stack : items) {
             displayItems.accept(stack);
