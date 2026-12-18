@@ -14,10 +14,13 @@ license="MIT"
 # A URL to refer people to when problems occur with this mod
 #issueTrackerURL="https://change.me.to.your.issue.tracker.example.invalid/" #optional
 
+updateJSONURL="https://raw.githubusercontent.com/KototopCMB/CreateTorpedoTroubles/main/updates.json"
+displayURL="https://modrinth.com/mod/create-torpedo-troubles"
+
 # A list of mods - how many allowed here is determined by the individual mod loader
 [[mods]]
 modId="createtorpedotroubles"
-version="0.0.6-0.5"
+version="0.0.6-0.6"
 displayName="Create Torpedo Troubles"
 authors="Kototop_CMB, hexell_dev, kvensd32, fokenjessebendingrodriguez, Lenbot7, riftyboi, rbasamoyai"
 description="""Create addon about destructions! It adds a lot of parts to create various rockets bombs and torpedoes!"""
