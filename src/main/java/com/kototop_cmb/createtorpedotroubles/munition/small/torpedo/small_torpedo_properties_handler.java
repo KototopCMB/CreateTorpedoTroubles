@@ -29,7 +29,6 @@ public class small_torpedo_properties_handler extends EntityPropertiesTypeHandle
         float explosivePower = GsonHelper.getAsFloat(obj, "explosive_power", 5.0F);
         double acceleration = GsonHelper.getAsDouble(obj, "acceleration", 0.15);
         int burnTime = GsonHelper.getAsInt(obj, "burn_time", 900);
-        double targetDepth = GsonHelper.getAsDouble(obj, "target_depth", 2);
         return new small_torpedo_properties(ballistics, damage, explosivePower, acceleration, burnTime);
     }
 
@@ -40,7 +39,6 @@ public class small_torpedo_properties_handler extends EntityPropertiesTypeHandle
         float explosivePower = buf.readFloat();
         double acceleration = buf.readDouble();
         int burnTime = buf.readInt();
-        double targetDepth = buf.readDouble();
         return new small_torpedo_properties(ballistics, damage, explosivePower, acceleration, burnTime);
     }
 
