@@ -212,6 +212,7 @@
   "createtorpedotroubles.brass_wire.tooltip.summary": "Used for soldering iron parts and in guidance systems.",
 
   "item.createtorpedotroubles.iron_base_small_warhead": "Small Warhead Iron Casing",
+  "item.createtorpedotroubles.incomplete_iron_base_small_warhead": "Incomplete Small Warhead Iron Casing",
 
   "gui.goggles.fluid_container": "Fluid Container:",
   "gui.goggles.fluid_container.capacity": "Capacity: %s mB",

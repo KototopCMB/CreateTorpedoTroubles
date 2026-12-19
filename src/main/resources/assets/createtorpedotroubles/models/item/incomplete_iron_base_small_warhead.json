@@ -1,0 +1,97 @@
+{
+	"format_version": "1.21.11",
+	"credit": "Made with Blockbench",
+	"textures": {
+		"1": "createtorpedotroubles:item/crafting_components/iron_base_small_warhead"
+	},
+	"elements": [
+		{
+			"from": [5, 5, 7],
+			"to": [5, 11, 14],
+			"rotation": {"angle": 0, "axis": "y", "origin": [5, 5, 2]},
+			"faces": {
+				"east": {"uv": [9, 6, 16, 0], "rotation": 180, "texture": "#1"},
+				"west": {"uv": [9, 0, 16, 6], "texture": "#1"}
+			}
+		},
+		{
+			"from": [5, 5, 7],
+			"to": [11, 5, 14],
+			"rotation": {"angle": 0, "axis": "y", "origin": [5, 5, 2]},
+			"faces": {
+				"up": {"uv": [9, 6, 16, 0], "rotation": 90, "texture": "#1"},
+				"down": {"uv": [9, 0, 16, 6], "rotation": 270, "texture": "#1"}
+			}
+		},
+		{
+			"from": [5, 11, 7],
+			"to": [11, 11, 14],
+			"rotation": {"angle": 0, "axis": "y", "origin": [5, 11, 2]},
+			"faces": {
+				"up": {"uv": [9, 0, 16, 6], "rotation": 90, "texture": "#1"},
+				"down": {"uv": [9, 6, 16, 0], "rotation": 270, "texture": "#1"}
+			}
+		},
+		{
+			"from": [11, 5, 7],
+			"to": [11, 11, 14],
+			"rotation": {"angle": 0, "axis": "y", "origin": [11, 5, 2]},
+			"faces": {
+				"east": {"uv": [9, 0, 16, 6], "rotation": 180, "texture": "#1"},
+				"west": {"uv": [9, 6, 16, 0], "texture": "#1"}
+			}
+		},
+		{
+			"from": [5, 5, 14],
+			"to": [11, 11, 14],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 0, 17]},
+			"faces": {
+				"north": {"uv": [16, 10, 10, 16], "texture": "#1"},
+				"south": {"uv": [10, 10, 16, 16], "texture": "#1"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [90, 0, 0],
+			"translation": [0, -2, 0],
+			"scale": [0.5, 0.5, 0.5]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [90, 0, 0],
+			"translation": [0, -2, 0],
+			"scale": [0.5, 0.5, 0.5]
+		},
+		"firstperson_righthand": {
+			"rotation": [15, 20, 0],
+			"translation": [2.5, 0, 0],
+			"scale": [0.75, 0.75, 0.75]
+		},
+		"firstperson_lefthand": {
+			"rotation": [15, 20, 0],
+			"translation": [2.5, 0, 0],
+			"scale": [0.75, 0.75, 0.75]
+		},
+		"ground": {
+			"rotation": [-90, 90, 0],
+			"translation": [0, 0.5, 0],
+			"scale": [0.5, 0.5, 0.5]
+		},
+		"gui": {
+			"rotation": [120, 0, 45]
+		},
+		"fixed": {
+			"rotation": [0, -90, 0],
+			"scale": [0.5, 0.5, 0.5]
+		}
+	},
+	"groups": [
+		{
+			"name": "warhead",
+			"origin": [0, 0, 0],
+			"scope": 0,
+			"color": 0,
+			"children": [0, 1, 2, 3, 4]
+		}
+	]
+}

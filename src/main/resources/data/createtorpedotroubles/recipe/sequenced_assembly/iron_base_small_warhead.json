@@ -1,0 +1,46 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "createtorpedotroubles:square_iron_sheet"
+  },
+  "loops": 3,
+  "results": [
+    {
+      "id": "createtorpedotroubles:iron_base_small_warhead"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createtorpedotroubles:incomplete_iron_base_small_warhead"
+        },
+        {
+          "item": "createtorpedotroubles:long_iron_sheet"
+        }
+      ],
+      "results": [
+        {
+          "id": "createtorpedotroubles:incomplete_iron_base_small_warhead"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "createtorpedotroubles:incomplete_iron_base_small_warhead"
+        }
+      ],
+      "results": [
+        {
+          "id": "createtorpedotroubles:incomplete_iron_base_small_warhead"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "createtorpedotroubles:incomplete_iron_base_small_warhead"
+  }
+}

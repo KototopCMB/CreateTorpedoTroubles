@@ -210,6 +210,7 @@
   "createtorpedotroubles.brass_wire.tooltip.summary": "Используется для пайки железных деталей и в системах наведения.",
 
   "item.createtorpedotroubles.iron_base_small_warhead": "Железный корпус малой боеголовки",
+  "item.createtorpedotroubles.incomplete_iron_base_small_warhead": "Незавершенный железный корпус малой боеголовки",
 
   "gui.goggles.fluid_container": "Fluid Container:",
   "gui.goggles.fluid_container.capacity": "Capacity: %s mB",
