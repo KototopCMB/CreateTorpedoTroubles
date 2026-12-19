@@ -27,11 +27,11 @@ public class small_smoke_bomb_projectile extends small_bomb_projectile {
     @Override
     protected void detonate(Position position) {
         small_bomb_properties props = this.getBombProperties();
-        float explosivePower = props.explosivePower();
         SmokeExplosion explosion = new SmokeExplosion(
                 this.level(), this,
                 position.x(), position.y(), position.z(),
-                explosivePower, explosivePower*3/2,
+                0,
+                0,
                 ((CBCCfgMunitions.GriefState) CBCConfigs.server().munitions.damageRestriction.get()).explosiveInteraction()
         );
         CreateBigCannons.handleCustomExplosion(this.level(), explosion);
