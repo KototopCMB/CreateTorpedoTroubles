@@ -14,7 +14,6 @@ license="MIT"
 # A URL to refer people to when problems occur with this mod
 #issueTrackerURL="https://change.me.to.your.issue.tracker.example.invalid/" #optional
 
-updateJSONURL="https://raw.githubusercontent.com/KototopCMB/CreateTorpedoTroubles/main/updates.json"
 displayURL="https://modrinth.com/mod/create-torpedo-troubles"
 
 # A list of mods - how many allowed here is determined by the individual mod loader
