@@ -1,0 +1,22 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+    "item": "createtorpedotroubles:long_iron_sheet"
+    },
+    {
+    "item": "createtorpedotroubles:long_iron_sheet"
+    },
+    {
+    "item": "createtorpedotroubles:long_iron_sheet"
+    },
+    {
+    "item": "createtorpedotroubles:long_iron_sheet"
+    }
+  ],
+  "results": [
+    {
+      "id": "createtorpedotroubles:long_iron_sheet_pack"
+    }
+  ]
+}
