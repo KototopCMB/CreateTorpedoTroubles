@@ -1,6 +1,73 @@
 {
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "createtorpedotroubles:item/crafting_components/incomplete_small_air_tank"
-  }
+	"format_version": "1.21.11",
+	"credit": "Made with Blockbench",
+	"texture_size": [32, 32],
+	"textures": {
+		"1": "createtorpedotroubles:item/munitions/small_torpedo",
+		"particle": "createtorpedotroubles:item/munitions/small_torpedo"
+	},
+	"elements": [
+		{
+			"from": [6, 6, 0],
+			"to": [10, 6, 16],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 0, 3]},
+			"faces": {
+				"up": {"uv": [0, 2, 8, 4], "rotation": 90, "texture": "#1"},
+				"down": {"uv": [8, 2, 0, 4], "rotation": 90, "texture": "#1"}
+			}
+		},
+		{
+			"from": [6, 6, 0],
+			"to": [10, 10, 0],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 0, 3]},
+			"faces": {
+				"north": {"uv": [0, 4, 2, 6], "texture": "#1"},
+				"south": {"uv": [0, 4, 2, 6], "texture": "#1"}
+			}
+		},
+		{
+			"from": [10, 6, 0],
+			"to": [10, 10, 16],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 0, 3]},
+			"faces": {
+				"east": {"uv": [8, 0, 0, 2], "texture": "#1"},
+				"west": {"uv": [0, 0, 8, 2], "texture": "#1"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [90, 0, 0],
+			"translation": [0, -2, 0],
+			"scale": [0.5, 0.5, 0.5]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [90, 0, 0],
+			"translation": [0, -2, 0],
+			"scale": [0.5, 0.5, 0.5]
+		},
+		"firstperson_righthand": {
+			"rotation": [15, 20, 0],
+			"translation": [2.5, 0, 0],
+			"scale": [0.75, 0.75, 0.75]
+		},
+		"firstperson_lefthand": {
+			"rotation": [15, 20, 0],
+			"translation": [2.5, 0, 0],
+			"scale": [0.75, 0.75, 0.75]
+		},
+		"ground": {
+			"rotation": [-90, 90, 0],
+			"translation": [0, 3, 0],
+			"scale": [0.5, 0.5, 0.5]
+		},
+		"gui": {
+			"rotation": [30, 45, 0],
+			"scale": [0.4, 0.4, 0.4]
+		},
+		"fixed": {
+			"rotation": [0, -90, 0],
+			"scale": [0.5, 0.5, 0.5]
+		}
+	}
 }

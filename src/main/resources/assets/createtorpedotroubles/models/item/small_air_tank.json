@@ -1,9 +1,10 @@
 {
 	"format_version": "1.21.11",
 	"credit": "Made with Blockbench",
-	"texture_size": [64, 64],
+	"texture_size": [32, 32],
 	"textures": {
-		"7": "createtorpedotroubles:item/munitions/small_he_torpedo"
+		"1": "createtorpedotroubles:item/munitions/small_torpedo",
+		"particle": "createtorpedotroubles:item/munitions/small_torpedo"
 	},
 	"elements": [
 		{
@@ -11,12 +12,12 @@
 			"to": [10, 10, 16],
 			"rotation": {"angle": 0, "axis": "y", "origin": [0, 0, 3]},
 			"faces": {
-				"north": {"uv": [5.5, 5, 6.5, 6], "texture": "#7"},
-				"east": {"uv": [5.5, 3, 1.5, 4], "texture": "#7"},
-				"south": {"uv": [8, 2.75, 9, 3.75], "texture": "#7"},
-				"west": {"uv": [1.5, 3, 5.5, 4], "texture": "#7"},
-				"up": {"uv": [2.5, 9, 1.5, 5], "texture": "#7"},
-				"down": {"uv": [3.5, 5, 2.5, 9], "texture": "#7"}
+				"north": {"uv": [0, 4, 2, 6], "texture": "#1"},
+				"east": {"uv": [8, 0, 0, 2], "texture": "#1"},
+				"south": {"uv": [4, 4, 6, 6], "texture": "#1"},
+				"west": {"uv": [0, 2, 8, 4], "texture": "#1"},
+				"up": {"uv": [0, 0, 8, 2], "rotation": 90, "texture": "#1"},
+				"down": {"uv": [8, 2, 0, 4], "rotation": 90, "texture": "#1"}
 			}
 		}
 	],
@@ -54,22 +55,5 @@
 			"rotation": [0, -90, 0],
 			"scale": [0.5, 0.5, 0.5]
 		}
-	},
-	"groups": [
-		{
-			"name": "small rocket",
-			"origin": [0, 0, 0],
-			"scope": 0,
-			"color": 0,
-			"children": [
-				{
-					"name": "fuel+engine",
-					"origin": [0, 0, 0],
-					"scope": 0,
-					"color": 0,
-					"children": [0]
-				}
-			]
-		}
-	]
+	}
 }
