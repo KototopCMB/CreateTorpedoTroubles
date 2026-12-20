@@ -313,6 +313,8 @@
   "createtorpedotroubles.config.smallRocketsNitroBoost": "Nitro fuel acceleration multiplier",
   "createtorpedotroubles.config.exhaustDamage": "Exhaust damage",
 
-  "message.createtorpedotroubles.update_available": "A new version is available! Installed: %s, latest: %s",
-  "message.createtorpedotroubles.update_link": "[Open update page]"
+  "message.createtorpedotroubles.update_available1": "A new version is available!",
+  "message.createtorpedotroubles.update_available2": "Installed: %s, ",
+  "message.createtorpedotroubles.update_available3": "latest: %s",
+  "message.createtorpedotroubles.update_link": "[Mod page]"
 }

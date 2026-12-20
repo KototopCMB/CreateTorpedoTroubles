@@ -120,12 +120,17 @@ public class UpdateCheckHandler {
                 .map(c -> c.getModInfo().getVersion().toString())
                 .orElse("unknown");
 
-        MutableComponent message = Component.literal("[CTT] ")
+        MutableComponent message1 = Component.literal("[CTT] ")
                 .withStyle(ChatFormatting.GOLD, ChatFormatting.BOLD)
-                .append(Component.translatable("message.createtorpedotroubles.update_available", currentVersion, latestVersion)
+                .append(Component.translatable("message.createtorpedotroubles.update_available1")
                         .withStyle(ChatFormatting.YELLOW));
 
-        mc.player.displayClientMessage(message, false);
+        MutableComponent message2 = (Component.translatable("message.createtorpedotroubles.update_available2", currentVersion)
+                        .withStyle(ChatFormatting.RED)).append((Component.translatable("message.createtorpedotroubles.update_available3", latestVersion)
+                        .withStyle(ChatFormatting.GREEN)));
+
+        mc.player.displayClientMessage(message1, false);
+        mc.player.displayClientMessage(message2, false);
 
         if (homepage != null && !homepage.isEmpty()) {
             MutableComponent link = Component.translatable("message.createtorpedotroubles.update_link")

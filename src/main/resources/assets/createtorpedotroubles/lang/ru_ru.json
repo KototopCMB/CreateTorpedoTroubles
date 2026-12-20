@@ -310,6 +310,8 @@
   "createtorpedotroubles.config.smallRocketsNitroBoost": "Коэффициент ускорения нитро-топлива",
   "createtorpedotroubles.config.exhaustDamage": "Урон от двигателя ракеты",
 
-  "message.createtorpedotroubles.update_available": "Доступна новая версия! Установлена: %s, актуальная: %s",
-  "message.createtorpedotroubles.update_link": "[Открыть страницу обновления]"
+  "message.createtorpedotroubles.update_available1": "Доступна новая версия!",
+  "message.createtorpedotroubles.update_available2": "Установлена: %s, ",
+  "message.createtorpedotroubles.update_available3": "актуальная: %s",
+  "message.createtorpedotroubles.update_link": "[Страница мода]"
 }
